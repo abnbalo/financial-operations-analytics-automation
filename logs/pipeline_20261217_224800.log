@@ -1,0 +1,45 @@
+22:48:00 INFO    FinServe pipeline run 20261217_224800 started
+22:48:00 INFO    STAGE 1 extract
+22:48:01 INFO      extracted departments              20 rows
+22:48:01 INFO      extracted employees               200 rows
+22:48:01 INFO      extracted customers             10120 rows
+22:48:01 INFO      extracted transactions         100830 rows
+22:48:01 INFO      extracted service_requests      15090 rows
+22:48:01 INFO      extracted expenses               5040 rows
+22:48:01 INFO      extracted exceptions             3025 rows
+22:48:01 INFO    STAGE 2-4 clean / validate / transform
+22:48:01 INFO      CUS-01  Exact duplicate customer row               removed      120
+22:48:01 INFO      CUS-03  Inconsistent region/segment spelling       corrected    622
+22:48:01 INFO      TXN-01  Exact duplicate row                        removed      816
+22:48:01 INFO      TXN-02  Duplicate transaction_id (kept latest)     removed       14
+22:48:01 INFO      TXN-09  Inconsistent status/channel category       corrected  10611
+22:48:01 INFO      TXN-05  Invalid transaction date                   rejected      45
+22:48:01 INFO      TXN-06  Future-dated transaction                   rejected      35
+22:48:01 INFO      TXN-08  Missing amount                             rejected      60
+22:48:01 INFO      TXN-04  Negative amount on non-refund              rejected     139
+22:48:02 INFO      TXN-07  Missing/invalid department (imputed from employee) corrected    399
+22:48:02 INFO      TXN-03  Missing customer_id                        flagged      499
+22:48:02 INFO      SR-01   Exact duplicate row                        removed       90
+22:48:02 INFO      SR-02   Inconsistent category spelling             corrected    311
+22:48:02 INFO      SR-03   Missing customer_id                        flagged       40
+22:48:02 INFO      SR-04   Resolved before opened (excluded from SLA) flagged       28
+22:48:02 INFO      EXP-01  Exact duplicate row                        removed       40
+22:48:02 INFO      EXP-02  Department code format                     corrected    183
+22:48:02 INFO      EXP-03  Missing department (cannot allocate cost)  rejected      25
+22:48:02 INFO      EXP-04  Missing amount                             rejected      15
+22:48:02 INFO      EXC-01  Exact duplicate row                        removed       25
+22:48:02 INFO      EXC-02  Orphan exception (no matching transaction) rejected      29
+22:48:02 INFO    STAGE 5 load warehouse + KPI views
+22:48:02 INFO      loaded dim_department                 20 rows
+22:48:02 INFO      loaded dim_customer                10000 rows
+22:48:02 INFO      loaded dim_employee                  200 rows
+22:48:02 INFO      loaded fact_transactions           99721 rows
+22:48:02 INFO      loaded fact_service_requests       15000 rows
+22:48:02 INFO      loaded fact_expenses                4960 rows
+22:48:02 INFO      loaded fact_exceptions              2971 rows
+22:48:02 INFO    STAGE 6 export
+22:48:03 INFO      exported 7 clean tables, 11 Tableau extracts, 3 rejected files
+22:48:03 INFO      archived incoming batch files: transactions_2026-12-07_to_2026-12-13.csv
+22:48:03 INFO    STAGE 7 weekly report
+22:48:03 INFO      weekly report written: weekly_report_2026-12-07 (.md/.html)
+22:48:03 INFO    Run 20261217_224800 finished: SUCCESS in 2.92s (rows loaded 132,872, rejected 348, DQ issue records 14,146)

@@ -1,0 +1,280 @@
+transaction_id,customer_id,txn_timestamp,txn_type,channel,amount_gbp,status,processing_minutes,processed_timestamp,processing_dept_id,employee_id,_source_file,status_raw,channel_raw,rejected_rule
+T0005090,C000481,,Card Purchase,Mobile,40.85,Completed,3.5,2025-02-14 10:27:46,D11,E0152,transactions_history.csv,Completed,Mobile App,TXN-05
+T0005160,C008532,,Faster Payment,Mobile,424.25,Completed,4.2,2025-02-14 14:44:55,D04,E0062,transactions_history.csv,Completed,Mobile,TXN-05
+T0009230,C004226,,Faster Payment,Mobile,71.82,Completed,1.2,2025-03-21 12:33:03,D01,E0013,transactions_history.csv,Completed,Mobile,TXN-05
+T0010222,C006031,,Card Purchase,Online,126.27,Failed,5.9,2025-03-30 08:01:34,D11,E0161,transactions_history.csv,Failed,Online,TXN-05
+T0011805,C002184,,Card Purchase,Mobile,17.89,Completed,2.4,2025-04-12 12:21:41,D05,E0081,transactions_history.csv,Completed,MOBILE,TXN-05
+T0013925,C001338,,Card Purchase,Mobile,41.47,Completed,7.2,2025-04-30 06:17:13,D11,E0157,transactions_history.csv,Completed,Mobile,TXN-05
+T0020336,C004760,,Card Purchase,Online,69.37,Completed,1.3,2025-06-20 12:59:52,D01,E0012,transactions_history.csv,Completed,Online,TXN-05
+T0020431,C008403,,Faster Payment,Mobile,1838.53,Completed,6.1,2025-06-21 09:46:08,D03,E0035,transactions_history.csv,Completed,Mobile,TXN-05
+T0021330,C000315,,Direct Debit,Mobile,52.35,Completed,3.1,2025-06-28 08:55:15,D01,E0014,transactions_history.csv,Completed,Mobile,TXN-05
+T0022857,C008173,,Transfer,Online,152.11,Completed,3.9,2025-07-10 14:00:34,D04,E0049,transactions_history.csv,Completed,Online,TXN-05
+T0024072,C006610,,International Payment,Mobile,954.31,Completed,17.3,2025-07-21 12:23:14,D02,E0024,transactions_history.csv,Completed,Mobile,TXN-05
+T0024989,C006662,,Card Purchase,Mobile,18.01,Completed,2.2,2025-07-28 12:51:55,D11,E0158,transactions_history.csv,Completed,Mobile,TXN-05
+T0025057,C000924,,Faster Payment,Online,388.32,Completed,2.8,2025-07-28 18:00:24,D05,E0068,transactions_history.csv,Completed,Online,TXN-05
+T0026426,C000161,,Transfer,Mobile,130.44,Completed,3.2,2025-08-07 14:09:57,D03,E0039,transactions_history.csv,Completed,Mobile,TXN-05
+T0027854,C008033,,Card Purchase,Online,44.45,Completed,2.4,2025-08-19 09:47:46,D05,E0076,transactions_history.csv,Completed,Online,TXN-05
+T0033533,C005258,,Card Purchase,Mobile,562.49,Completed,1.6,2025-09-30 14:42:04,D02,E0031,transactions_history.csv,Completed,Mobile,TXN-05
+T0033950,C004593,,Refund,Online,-73.8,Completed,7.3,2025-10-03 10:27:15,D02,E0017,transactions_history.csv,Completed,online banking,TXN-05
+T0042513,C000034,,Loan Repayment,Branch,272.97,Completed,3.7,2025-12-05 12:34:33,D12,E0162,transactions_history.csv,Completed,Branch,TXN-05
+T0046977,C006488,,Direct Debit,Mobile,137.15,Completed,6.2,2026-01-06 11:47:34,D03,E0039,transactions_history.csv,Completed,Mobile,TXN-05
+T0049034,C001676,,Direct Debit,Branch,31.12,Completed,4.4,2026-01-20 17:11:40,D03,E0038,transactions_history.csv,Completed,Branch,TXN-05
+T0049849,C007766,,Direct Debit,Phone,97.12,Completed,0.9,2026-01-26 17:27:40,D02,E0031,transactions_history.csv,Completed,Phone,TXN-05
+T0049951,C002424,,Refund,Mobile,-29.42,Completed,4.1,2026-01-27 13:11:53,D03,E0041,transactions_history.csv,Completed,Mobile,TXN-05
+T0052806,C000752,,Loan Repayment,Online,1149.43,Completed,10.2,2026-02-16 16:02:17,,E0164,transactions_history.csv,Completed,Online,TXN-05
+T0055748,C001163,,Faster Payment,Phone,56.15,Completed,5.4,2026-03-09 10:33:08,D02,E0029,transactions_history.csv,Completed,telephone,TXN-05
+T0058997,C008862,,Transfer,Mobile,687.64,Completed,1.5,2026-03-30 16:45:09,D02,E0021,transactions_history.csv,Completed,Mobile,TXN-05
+T0060744,C005494,,Loan Repayment,Mobile,278.26,Failed,16.6,2026-04-10 15:30:25,D12,E0165,transactions_history.csv,Failed,Mobile App,TXN-05
+T0066801,C009982,,Card Purchase,Branch,91.23,Completed,3.2,2026-05-21 16:14:03,D11,E0160,transactions_history.csv,Completed,Branch,TXN-05
+T0072946,C006050,,Card Purchase,Mobile,46.52,Completed,2.6,2026-07-01 08:27:51,D04,E0056,transactions_history.csv,Completed,Mobile,TXN-05
+T0075593,C004857,,Faster Payment,Mobile,25.07,Completed,6.4,2026-07-17 13:14:43,D02,E0018,transactions_history.csv,Completed,Mobile,TXN-05
+T0077015,C008988,,Transfer,Mobile,1207.4,Completed,4.7,2026-07-27 11:57:34,D02,E0018,transactions_history.csv,Completed,Mobile,TXN-05
+T0077147,C004967,,Transfer,Online,711.91,Completed,1.8,2026-07-28 08:35:14,D04,E0058,transactions_history.csv,Completed,Online,TXN-05
+T0078961,C001312,,Direct Debit,Mobile,498.85,Completed,1.8,2026-08-07 14:44:23,D03,E0042,transactions_history.csv,Completed,Mobile,TXN-05
+T0080146,C000059,,Loan Repayment,Mobile,384.81,Completed,6.4,2026-08-16 06:24:54,D12,E0167,transactions_history.csv,Completed,Mobile,TXN-05
+T0081356,C009693,,Transfer,Online,235.24,Completed,1.8,2026-08-24 10:48:29,D03,E0039,transactions_history.csv,Completed,Online,TXN-05
+T0084592,C009388,,Faster Payment,Mobile,156.76,Completed,6.6,2026-09-12 08:21:04,D01,E0008,transactions_history.csv,Completed,Mobile,TXN-05
+T0086371,C005289,,Faster Payment,Online,592.36,Failed,7.0,2026-09-23 12:11:47,D01,E0003,transactions_history.csv,failed,Online,TXN-05
+T0086627,C005388,,Card Purchase,Online,42.8,Completed,5.1,2026-09-24 13:56:54,D02,E0023,transactions_history.csv,Completed,Online,TXN-05
+T0087567,C008284,,Loan Repayment,Online,1059.29,Completed,13.7,2026-09-30 12:43:50,D12,E0168,transactions_history.csv,Completed,Online,TXN-05
+T0088300,C007961,,Transfer,Mobile,992.04,Completed,4.6,2026-10-05 09:35:15,D02,E0019,transactions_history.csv,Completed,Mobile,TXN-05
+T0090272,C000847,,Loan Repayment,Online,783.86,Completed,11.5,2026-10-16 11:26:33,D12,E0164,transactions_history.csv,Completed,online banking,TXN-05
+T0092551,C002223,,Direct Debit,Mobile,145.32,Completed,2.8,2026-10-30 09:09:54,D02,E0028,transactions_history.csv,Completed,Mobile,TXN-05
+T0094804,C009793,,Card Purchase,Branch,261.72,Completed,14.0,2026-11-12 15:33:02,D11,E0156,transactions_history.csv,Completed,Branch,TXN-05
+T0096902,C004586,,Card Purchase,Mobile,237.99,Completed,5.5,2026-11-25 11:53:43,D11,E0158,transactions_history.csv,Completed,Mobile,TXN-05
+T0097236,C005863,,Faster Payment,Mobile,304.24,Failed,6.1,2026-11-27 08:49:19,D04,E0054,transactions_history.csv,Failed,Mobile,TXN-05
+T0097798,C008408,,Direct Debit,Mobile,78.86,Completed,2.6,2026-11-30 17:23:00,D02,E0025,transactions_history.csv,Completed,Mobile,TXN-05
+T0000472,C007743,2031-01-15 09:30:00,Faster Payment,Online,827.23,Completed,2.2,2025-01-05 10:34:01,D02,E0030,transactions_history.csv,Completed,Online,TXN-06
+T0000692,C008269,2031-01-15 09:30:00,Direct Debit,Phone,165.4,Failed,11.0,2025-01-07 10:23:44,D02,E0027,transactions_history.csv,Failed,Phone,TXN-06
+T0000747,C005074,2031-01-15 09:30:00,Refund,Online,-477.05,Completed,5.0,2025-01-07 14:11:27,D13,E0177,transactions_history.csv,Completed,Online,TXN-06
+T0001329,C002356,2031-01-15 09:30:00,Card Purchase,Online,51.59,Completed,6.7,2025-01-12 14:44:00,D01,E0015,transactions_history.csv,Completed,Online,TXN-06
+T0002551,C000848,2031-01-15 09:30:00,Card Purchase,Online,11.05,Completed,1.5,2025-01-23 08:17:40,D02,E0020,transactions_history.csv,Completed,Online,TXN-06
+T0004775,C007047,2031-01-15 09:30:00,Transfer,Mobile,104.35,Completed,4.9,2025-02-11 16:43:27,D04,E0053,transactions_history.csv,Completed,Mobile,TXN-06
+T0006096,C006121,2031-01-15 09:30:00,Card Purchase,Phone,124.36,Completed,2.4,2025-02-23 07:12:29,D11,E0158,transactions_history.csv,completed,Phone,TXN-06
+T0015357,C001411,2031-01-15 09:30:00,Direct Debit,Mobile,45.36,Completed,1.9,2025-05-12 09:16:18,D05,E0073,transactions_history.csv,Completed,Mobile,TXN-06
+T0017198,C000619,2031-01-15 09:30:00,International Payment,Mobile,2017.22,Completed,23.0,2025-05-27 07:52:46,D03,E0046,transactions_history.csv,Completed,Mobile,TXN-06
+T0019906,C007911,2031-01-15 09:30:00,Card Purchase,Online,38.52,Completed,2.1,2025-06-17 15:06:43,D11,E0153,transactions_history.csv,Completed,Online,TXN-06
+T0026271,C001794,2031-01-15 09:30:00,Refund,Mobile,-98.67,Completed,2.8,2025-08-06 12:59:00,D13,E0177,transactions_history.csv,Completed,Mobile,TXN-06
+T0026582,C009878,2031-01-15 09:30:00,Direct Debit,Mobile,340.77,Completed,4.7,2025-08-08 14:18:40,D05,E0076,transactions_history.csv,Completed,Mobile App,TXN-06
+T0030997,C002943,2031-01-15 09:30:00,Card Purchase,Mobile,55.32,Completed,2.2,2025-09-11 14:11:24,D04,E0056,transactions_history.csv,Completed,Mobile,TXN-06
+T0035903,C008045,2031-01-15 09:30:00,Loan Repayment,Mobile,827.01,Completed,4.4,2025-10-17 13:39:12,D12,E0168,transactions_history.csv,Completed,Mobile,TXN-06
+T0035941,C001549,2031-01-15 09:30:00,Transfer,Online,1718.89,Completed,3.3,2025-10-17 15:38:32,D03,E0033,transactions_history.csv,Completed,Online,TXN-06
+T0038632,C003165,2031-01-15 09:30:00,Faster Payment,Branch,250.56,Completed,2.7,2025-11-06 18:13:15,D02,E0030,transactions_history.csv,Completed,Branch,TXN-06
+T0040825,C007030,2031-01-15 09:30:00,Direct Debit,Mobile,168.69,Completed,4.0,2025-11-23 15:04:58,D04,E0060,transactions_history.csv,Completed,mobile app,TXN-06
+T0042324,C006692,2031-01-15 09:30:00,Direct Debit,Online,25.24,Completed,5.0,2025-12-04 11:30:04,D05,E0079,transactions_history.csv,Completed,Online,TXN-06
+T0042709,C005128,2031-01-15 09:30:00,Direct Debit,Phone,86.61,Completed,5.5,2025-12-07 11:23:11,D05,E0070,transactions_history.csv,Completed,Phone,TXN-06
+T0042906,C002514,2031-01-15 09:30:00,International Payment,Mobile,3531.34,Completed,13.7,2025-12-08 16:10:44,D02,E0030,transactions_history.csv,Completed,Mobile,TXN-06
+T0042985,C004473,2031-01-15 09:30:00,Transfer,Mobile,631.3,Completed,2.6,2025-12-09 10:34:20,D05,E0077,transactions_history.csv,Completed,Mobile,TXN-06
+T0053278,C004649,2031-01-15 09:30:00,Direct Debit,Mobile,658.03,Completed,2.0,2026-02-19 12:24:19,D01,E0002,transactions_history.csv,Completed,Mobile,TXN-06
+T0057714,C002284,2031-01-15 09:30:00,Loan Repayment,Mobile,418.09,Completed,3.4,2026-03-22 11:57:36,D12,E0169,transactions_history.csv,Completed,Mobile,TXN-06
+T0059802,C003826,2031-01-15 09:30:00,Faster Payment,Mobile,258.96,Completed,6.7,2026-04-04 15:43:19,D01,E0004,transactions_history.csv,Completed,Mobile,TXN-06
+T0061629,C006854,2031-01-15 09:30:00,Transfer,Mobile,448.69,Completed,1.8,2026-04-16 16:31:38,D01,E0007,transactions_history.csv,Completed,Mobile,TXN-06
+T0070710,C003553,2031-01-15 09:30:00,Card Purchase,Online,37.38,Completed,4.6,2026-06-16 13:32:22,D11,E0161,transactions_history.csv,Completed,Online,TXN-06
+T0074571,C007805,2031-01-15 09:30:00,Transfer,Phone,2652.32,Failed,10.3,2026-07-10 19:00:25,D04,E0050,transactions_history.csv,FAIL,Phone,TXN-06
+T0075248,C002068,2031-01-15 09:30:00,Card Purchase,Branch,276.25,Completed,4.3,2026-07-15 15:37:41,D11,E0155,transactions_history.csv,Completed,Branch,TXN-06
+T0079246,C008483,2031-01-15 09:30:00,Faster Payment,Online,1118.97,Completed,8.2,2026-08-10 12:07:32,D01,E0005,transactions_history.csv,Completed,online banking,TXN-06
+T0080597,C002746,2031-01-15 09:30:00,Faster Payment,Mobile,742.47,Completed,3.3,2026-08-19 06:58:30,D03,E0047,transactions_history.csv,Completed,Mobile,TXN-06
+T0082880,C009640,2031-01-15 09:30:00,Direct Debit,Mobile,88.78,Completed,5.2,2026-09-02 12:01:47,D01,E0010,transactions_history.csv,Completed,Mobile,TXN-06
+T0093180,C000743,2031-01-15 09:30:00,Faster Payment,Mobile,923.86,Completed,5.6,2026-11-03 13:38:02,D01,E0002,transactions_history.csv,Completed,Mobile,TXN-06
+T0095029,C006473,2031-01-15 09:30:00,Transfer,Mobile,3678.76,Completed,2.9,2026-11-13 17:31:09,D03,E0045,transactions_history.csv,Completed,Mobile,TXN-06
+T0095529,C002294,2031-01-15 09:30:00,Transfer,Mobile,97.39,Completed,6.5,2026-11-17 13:39:58,D04,E0053,transactions_history.csv,Completed,Mobile,TXN-06
+T0099446,C002176,2031-01-15 09:30:00,Refund,Mobile,-81.03,Completed,2.0,2026-12-10 11:16:33,D13,E0173,transactions_2026-12-07_to_2026-12-13.csv,Completed,Mobile,TXN-06
+T0000094,C002725,2025-01-01 15:10:00,Transfer,Mobile,,Completed,2.4,2025-01-01 15:12:56,D01,E0004,transactions_history.csv,Completed,Mobile,TXN-08
+T0000106,C000012,2025-01-01 16:39:18,Direct Debit,Mobile,,Failed,13.9,2025-01-01 16:53:12,D05,E0079,transactions_history.csv,Failed,Mobile,TXN-08
+T0000532,C001867,2025-01-06 09:14:00,International Payment,Online,,Completed,10.4,2025-01-06 09:24:24,D01,E0011,transactions_history.csv,Completed,Online,TXN-08
+T0003429,C000714,2025-01-30 15:21:00,Direct Debit,Online,,Completed,4.2,2025-01-30 15:25:32,D03,E0045,transactions_history.csv,Completed,Online,TXN-08
+T0003704,C007462,2025-02-02 15:14:11,Faster Payment,Online,,Completed,5.3,2025-02-02 15:19:29,D03,E0044,transactions_history.csv,Completed,Online,TXN-08
+T0004667,C004966,2025-02-11 09:24:04,Faster Payment,Online,,Completed,3.6,2025-02-11 09:27:40,D05,E0070,transactions_history.csv,Completed,Online,TXN-08
+T0009013,C002200,2025-03-19 14:57:06,Direct Debit,Mobile,,Completed,7.8,2025-03-19 15:04:54,D01,E0012,transactions_history.csv,Completed,Mobile,TXN-08
+T0009539,C001796,2025-03-24 15:57:02,Refund,Online,,Completed,2.0,2025-03-24 15:59:02,D02,E0028,transactions_history.csv,Success,Online,TXN-08
+T0009878,C004201,2025-03-27 11:05:09,Direct Debit,Online,,Completed,3.3,2025-03-27 11:08:27,D01,E0008,transactions_history.csv,Completed,Online,TXN-08
+T0011002,C008020,2025-04-05 14:10:04,Card Purchase,Mobile,,Completed,3.1,2025-04-05 14:13:10,D04,E0059,transactions_history.csv,Completed,Mobile,TXN-08
+T0011261,C007443,2025-04-08 10:15:00,Refund,Mobile,,Completed,2.1,2025-04-08 10:17:06,D02,E0028,transactions_history.csv,Completed,Mobile,TXN-08
+T0011417,C008420,2025-04-09 11:58:09,Direct Debit,Branch,,Completed,8.2,2025-04-09 12:06:21,D02,E0031,transactions_history.csv,Completed,Branch,TXN-08
+T0012075,C001269,2025-04-15 09:28:50,Direct Debit,Online,,Completed,11.1,2025-04-15 09:39:56,D04,E0055,transactions_history.csv,Completed,ONLINE,TXN-08
+T0013098,C000391,2025-04-23 10:54:03,International Payment,Online,,Completed,31.9,2025-04-23 11:25:57,D01,E0009,transactions_history.csv,Completed,Online,TXN-08
+T0015417,C003105,2025-05-12 13:08:51,Card Purchase,Mobile,,Completed,4.9,2025-05-12 13:13:45,D02,E0018,transactions_history.csv,Completed,Mobile,TXN-08
+T0017164,C005245,2025-05-26 15:52:37,Card Purchase,Online,,Completed,8.3,2025-05-26 16:00:55,D11,E0154,transactions_history.csv,Completed,Online,TXN-08
+T0018526,C004539,2025-06-06 11:21:46,Card Purchase,Online,,Completed,3.9,2025-06-06 11:25:40,D11,E0161,transactions_history.csv,Completed,Online,TXN-08
+T0020436,C008289,2025-06-21 10:09:33,Faster Payment,Mobile,,Completed,12.0,2025-06-21 10:21:33,D02,E0028,transactions_history.csv,Completed,Mobile,TXN-08
+T0029174,C009745,2025-08-28 14:06:56,Faster Payment,Online,,Completed,1.5,2025-08-28 14:08:26,D01,E0004,transactions_history.csv,Completed,Online,TXN-08
+T0030983,C007544,2025-09-11 13:23:02,Faster Payment,Online,,Completed,1.2,2025-09-11 13:24:14,D04,E0051,transactions_history.csv,Completed,Online,TXN-08
+T0031009,C004775,2025-09-11 14:48:45,Card Purchase,Mobile,,Completed,5.8,2025-09-11 14:54:33,D02,E0026,transactions_history.csv,Success,Mobile,TXN-08
+T0032209,C005227,2025-09-20 15:46:48,Transfer,Online,,Completed,3.6,2025-09-20 15:50:24,D02,E0019,transactions_history.csv,Completed,Online,TXN-08
+T0033467,C008640,2025-09-30 11:28:15,Faster Payment,Mobile,,Completed,4.5,2025-09-30 11:32:45,D02,E0017,transactions_history.csv,Completed,Mobile,TXN-08
+T0033910,C009599,2025-10-02 20:16:21,Refund,Online,,Completed,2.3,2025-10-02 20:18:39,D02,E0032,transactions_history.csv,Success,online banking,TXN-08
+T0034069,C001940,2025-10-03 18:55:14,Faster Payment,Mobile,,Completed,3.3,2025-10-03 18:58:32,D05,E0068,transactions_history.csv,Completed,Mobile,TXN-08
+T0034662,C002778,2025-10-08 15:33:45,Faster Payment,Online,,Completed,1.2,2025-10-08 15:34:57,D04,E0061,transactions_history.csv,Completed,Online,TXN-08
+T0038023,C000283,2025-11-03 08:11:08,Direct Debit,Online,,Completed,2.1,2025-11-03 08:13:14,D03,E0045,transactions_history.csv,Completed,Online,TXN-08
+T0040174,C001980,2025-11-18 13:51:00,Faster Payment,Mobile,,Completed,2.9,2025-11-18 13:54:34,D02,E0029,transactions_history.csv,Completed,Mobile,TXN-08
+T0041720,C008933,2025-11-29 14:59:30,Card Purchase,Mobile,,Completed,5.2,2025-11-29 15:04:42,D03,E0044,transactions_history.csv,Completed,Mobile,TXN-08
+T0043023,C005944,2025-12-09 12:33:16,Faster Payment,Mobile,,Completed,3.0,2025-12-09 12:36:16,D03,E0033,transactions_history.csv,Completed,Mobile,TXN-08
+T0044370,C001023,2025-12-18 13:56:53,Card Purchase,Mobile,,Completed,4.4,2025-12-18 14:01:17,D11,E0152,transactions_history.csv,Completed,Mobile,TXN-08
+T0044394,C009764,2025-12-18 15:50:01,Card Purchase,Mobile,,Completed,4.0,2025-12-18 15:54:01,D03,E0044,transactions_history.csv,Completed,Mobile,TXN-08
+T0045698,C004497,2025-12-28 11:40:28,Direct Debit,Online,,Completed,6.6,2025-12-28 11:47:04,D03,E0045,transactions_history.csv,Completed,Online,TXN-08
+T0047510,C006648,2026-01-09 13:53:18,Loan Repayment,Online,,Completed,5.7,2026-01-09 13:59:00,D12,E0164,transactions_history.csv,Completed,Online,TXN-08
+T0056905,C008251,2026-03-17 07:34:05,Card Purchase,Mobile,,Completed,3.2,2026-03-17 07:37:17,D03,E0037,transactions_history.csv,Completed,Mobile,TXN-08
+T0061003,C003187,2026-04-13 13:46:04,Refund,Branch,,Completed,5.8,2026-04-13 13:51:52,D04,E0051,transactions_history.csv,Completed,Branch,TXN-08
+T0061483,C002883,2026-04-16 07:10:40,Card Purchase,Mobile,,Completed,6.5,2026-04-16 07:17:10,D04,E0063,transactions_history.csv,Completed,Mobile,TXN-08
+T0062939,C005847,2026-04-26 12:38:38,Transfer,Mobile,,Completed,4.4,2026-04-26 12:43:02,D03,E0047,transactions_history.csv,Completed,Mobile,TXN-08
+T0065207,C009085,2026-05-11 14:25:00,Faster Payment,Mobile,,Completed,1.4,2026-05-11 14:26:36,D04,E0050,transactions_history.csv,Completed,Mobile,TXN-08
+T0065378,C005830,2026-05-12 14:19:03,Loan Repayment,Mobile,,Completed,6.9,2026-05-12 14:25:57,D12,E0169,transactions_history.csv,Completed,Mobile,TXN-08
+T0065767,C000922,2026-05-14 16:29:33,Loan Repayment,Mobile,,Completed,6.3,2026-05-14 16:35:51,D12,E0164,transactions_history.csv,Completed,Mobile,TXN-08
+T0066118,C008581,2026-05-17 14:17:40,International Payment,Mobile,,Completed,14.3,2026-05-17 14:31:58,D01,E0013,transactions_history.csv,Completed,Mobile,TXN-08
+T0068286,C008028,2026-06-01 12:28:51,Direct Debit,Mobile,,Completed,2.4,2026-06-01 12:31:15,D04,E0053,transactions_history.csv,Completed ,Mobile,TXN-08
+T0071013,C007829,2026-06-18 09:34:55,Transfer,Mobile,,Completed,1.4,2026-06-18 09:36:19,D05,E0076,transactions_history.csv,Completed,Mobile,TXN-08
+T0071031,C003876,2026-06-18 10:48:38,Card Purchase,Mobile,,Completed,4.0,2026-06-18 10:52:38,D01,E0004,transactions_history.csv,Completed,Mobile,TXN-08
+T0071306,C006023,2026-06-19 15:30:00,Faster Payment,Mobile,,Completed,2.6,2026-06-19 15:33:12,D03,E0043,transactions_history.csv,Completed,Mobile,TXN-08
+T0073995,C008328,2026-07-07 15:52:00,Faster Payment,Online,,Completed,1.9,2026-07-07 15:53:59,D05,E0076,transactions_history.csv,Completed,Online,TXN-08
+T0074827,C000098,2026-07-13 12:53:48,Card Purchase,Online,,Completed,2.2,2026-07-13 12:56:00,D11,E0155,transactions_history.csv,Completed,Online,TXN-08
+T0077771,C005002,2026-07-31 13:34:00,Loan Repayment,Online,,Completed,10.3,2026-07-31 13:44:34,D12,E0167,transactions_history.csv,Completed,Online,TXN-08
+T0080681,C003053,2026-08-19 13:20:40,Card Purchase,Mobile,,Completed,6.1,2026-08-19 13:26:46,D01,E0016,transactions_history.csv,Completed,MOBILE,TXN-08
+T0083679,C007530,2026-09-07 13:31:15,Direct Debit,Online,,Completed,5.1,2026-09-07 13:36:21,D04,E0061,transactions_history.csv,Completed,Online,TXN-08
+T0084987,C008094,2026-09-15 10:37:21,Faster Payment,Mobile,,Completed,9.1,2026-09-15 10:46:27,D02,E0019,transactions_history.csv,Completed,Mobile,TXN-08
+T0089108,C006551,2026-10-09 11:40:18,Faster Payment,Mobile,,Completed,2.0,2026-10-09 11:42:18,D03,E0045,transactions_history.csv,Completed,MOBILE,TXN-08
+T0089127,C009356,2026-10-09 12:14:53,Faster Payment,Mobile,,Completed,2.5,2026-10-09 12:17:23,D02,E0021,transactions_history.csv,Completed,Mobile,TXN-08
+T0091382,C002088,2026-10-23 07:13:47,Loan Repayment,Mobile,,Completed,6.4,2026-10-23 07:20:11,D12,E0168,transactions_history.csv,Completed ,Mobile,TXN-08
+T0092308,C000233,2026-10-28 17:33:38,Direct Debit,Branch,,Completed,9.7,2026-10-28 17:43:20,D03,E0035,transactions_history.csv,Completed,Branch,TXN-08
+T0094650,C003520,2026-11-11 19:39:41,Transfer,Mobile,,Completed,4.9,2026-11-11 19:44:35,D01,E0013,transactions_history.csv,Completed,Mobile,TXN-08
+T0095218,C008014,2026-11-15 17:52:38,Card Purchase,Mobile,,Completed,6.5,2026-11-15 17:59:08,D11,E0154,transactions_history.csv,Completed,Mobile,TXN-08
+T0096433,C003758,2026-11-22 17:07:42,Direct Debit,Mobile,,Completed,10.3,2026-11-22 17:18:00,D01,E0016,transactions_history.csv,Completed,Mobile,TXN-08
+T0098828,C009708,2026-12-07 11:27:30,Refund,Mobile,,Completed,10.5,2026-12-07 11:38:00,D01,E0012,transactions_2026-12-07_to_2026-12-13.csv,Completed,Mobile,TXN-08
+T0001531,C003951,2025-01-14 12:05:00,Card Purchase,Mobile,-47.42,Completed,4.1,2025-01-14 12:10:02,D11,E0153,transactions_history.csv,Completed,mobile app,TXN-04
+T0001581,C001565,2025-01-14 14:30:44,Card Purchase,Mobile,-31.85,Completed,7.3,2025-01-14 14:38:02,D11,E0153,transactions_history.csv,Completed,Mobile,TXN-04
+T0001983,C000283,2025-01-17 13:03:00,Faster Payment,Mobile,-63.87,Completed,1.6,2025-01-17 13:04:42,D03,E0040,transactions_history.csv,Completed,Mobile,TXN-04
+T0001996,C001869,2025-01-17 14:09:00,Loan Repayment,Branch,-857.85,Completed,35.0,2025-01-17 14:44:00,D12,E0169,transactions_history.csv,Completed,Branch,TXN-04
+T0002406,C006206,2025-01-22 07:24:44,Faster Payment,Mobile,-133.23,Completed,1.5,2025-01-22 07:26:14,D03,E0048,transactions_history.csv,Completed,Mobile,TXN-04
+T0002672,C007240,2025-01-23 16:42:10,Card Purchase,Mobile,-14.52,Completed,4.3,2025-01-23 16:46:28,D11,E0158,transactions_history.csv,Completed,Mobile,TXN-04
+T0002812,C008296,2025-01-25 10:41:57,Loan Repayment,Branch,-4896.42,Completed,3.6,2025-01-25 10:45:33,D12,E0162,transactions_history.csv,Completed,Branch,TXN-04
+T0002872,C009764,2025-01-26 09:56:58,Faster Payment,Mobile,-830.48,Completed,3.9,2025-01-26 10:00:52,D03,E0035,transactions_history.csv,Completed,Mobile,TXN-04
+T0002984,C002437,2025-01-27 12:40:19,Loan Repayment,Mobile,-2064.03,Completed,10.6,2025-01-27 12:50:55,D12,E0163,transactions_history.csv,Completed,Mobile,TXN-04
+T0003918,C009307,2025-02-04 13:18:05,Direct Debit,Mobile,-60.0,Completed,4.8,2025-02-04 13:22:53,D01,E0003,transactions_history.csv,Completed,Mobile,TXN-04
+T0004704,C003169,2025-02-11 12:43:32,Direct Debit,Mobile,-41.41,Completed,2.8,2025-02-11 12:46:20,D04,E0050,transactions_history.csv,Completed,Mobile,TXN-04
+T0005128,C004388,2025-02-14 12:25:45,Card Purchase,Online,-21.7,Completed,5.6,2025-02-14 12:31:21,D03,E0040,transactions_history.csv,Completed,Online,TXN-04
+T0005481,C004495,2025-02-17 19:50:12,Faster Payment,Branch,-557.17,Completed,5.9,2025-02-17 19:56:06,d01,E0013,transactions_history.csv,Completed,Branch,TXN-04
+T0006145,C008429,2025-02-23 17:55:47,Direct Debit,Mobile,-65.7,Completed,2.1,2025-02-23 17:57:53,D02,E0032,transactions_history.csv,Completed,Mobile,TXN-04
+T0006340,C005370,2025-02-25 10:37:08,Transfer,Mobile,-613.16,Completed,2.2,2025-02-25 10:39:20,D03,E0048,transactions_history.csv,Completed,Mobile,TXN-04
+T0006914,C001113,2025-03-01 15:02:19,Transfer,Mobile,-3317.43,Completed,3.9,2025-03-01 15:06:13,D04,E0056,transactions_history.csv,Completed,Mobile,TXN-04
+T0007145,C006735,2025-03-03 18:49:43,Loan Repayment,Mobile,-446.43,Completed,4.5,2025-03-03 18:54:13,D12,E0170,transactions_history.csv,Completed,Mobile,TXN-04
+T0008139,C008132,2025-03-12 12:05:10,Direct Debit,Mobile,-125.73,Completed,4.1,2025-03-12 12:09:16,D01,E0016,transactions_history.csv,Completed,Mobile,TXN-04
+T0009076,C003058,2025-03-20 10:59:40,Card Purchase,Mobile,-160.85,Completed,3.6,2025-03-20 11:03:16,D11,E0159,transactions_history.csv,Completed,Mobile,TXN-04
+T0009336,C008655,2025-03-22 13:26:26,Card Purchase,Online,-75.65,Completed,5.8,2025-03-22 13:32:14,D11,E0156,transactions_history.csv,Completed,web,TXN-04
+T0009929,C003162,2025-03-27 13:39:17,Direct Debit,Mobile,-29.9,Completed,3.1,2025-03-27 13:42:23,D03,E0036,transactions_history.csv,Completed,Mobile,TXN-04
+T0011435,C007633,2025-04-09 12:55:00,International Payment,Online,-2832.05,Completed,7.4,2025-04-09 13:03:22,D04,E0054,transactions_history.csv,completed,Online,TXN-04
+T0011864,C003193,2025-04-13 10:05:20,Direct Debit,Mobile,-34.28,Completed,3.6,2025-04-13 10:08:56,D01,E0002,transactions_history.csv,Completed,Mobile,TXN-04
+T0012604,C002345,2025-04-18 15:29:00,Card Purchase,Mobile,-89.99,Completed,4.2,2025-04-18 15:33:45,D11,E0159,transactions_history.csv,completed,Mobile,TXN-04
+T0012717,C005266,2025-04-20 09:49:40,Faster Payment,Mobile,-169.43,Completed,4.4,2025-04-20 09:54:04,D03,E0034,transactions_history.csv,Completed,Mobile,TXN-04
+T0013384,C009406,2025-04-25 08:20:04,Card Purchase,Online,-60.61,Completed,5.6,2025-04-25 08:25:40,D03,E0044,transactions_history.csv,Completed,Online,TXN-04
+T0013681,C006925,2025-04-28 09:31:58,Direct Debit,Mobile,-285.89,Completed,2.6,2025-04-28 09:34:34,D02,E0021,transactions_history.csv,Completed,Mobile,TXN-04
+T0014393,C009303,2025-05-03 14:19:01,Faster Payment,Online,-133.32,Completed,2.2,2025-05-03 14:21:13,D03,E0042,transactions_history.csv,Completed,Online,TXN-04
+T0014559,C007766,2025-05-05 12:41:06,Card Purchase,Online,-395.05,Completed,2.7,2025-05-05 12:43:48,D11,E0159,transactions_history.csv,Completed,Online,TXN-04
+T0015203,C006958,2025-05-09 18:00:24,Card Purchase,Online,-12.63,Completed,1.8,2025-05-09 18:02:12,D02,E0031,transactions_history.csv,Completed,Online,TXN-04
+T0015437,C001450,2025-05-12 14:08:10,Transfer,Online,-1805.31,Completed,6.8,2025-05-12 14:14:58,D02,E0029,transactions_history.csv,Completed,Online,TXN-04
+T0015783,C009531,2025-05-15 10:45:19,Faster Payment,Mobile,-58.22,Completed,4.4,2025-05-15 10:49:43,D03,E0043,transactions_history.csv,Completed,Mobile,TXN-04
+T0015961,C009419,2025-05-16 11:34:32,Card Purchase,Online,-38.91,Completed,1.4,2025-05-16 11:35:56,D11,E0154,transactions_history.csv,Completed,Online,TXN-04
+T0016173,C004578,2025-05-18 17:44:56,Card Purchase,Mobile,-32.51,Completed,2.0,2025-05-18 17:46:56,D01,E0008,transactions_history.csv,Completed,Mobile,TXN-04
+T0017496,C002691,2025-05-29 09:44:24,Faster Payment,Phone,-548.17,Completed,2.8,2025-05-29 09:47:12,D04,E0064,transactions_history.csv,Completed,Phone,TXN-04
+T0017929,C000146,2025-06-02 11:59:56,Card Purchase,Mobile,-93.57,Completed,5.8,2025-06-02 12:05:44,D11,E0161,transactions_history.csv,Completed,Mobile,TXN-04
+T0018393,C009597,2025-06-05 12:20:04,Card Purchase,Mobile,-23.75,Completed,4.5,2025-06-05 12:24:34,D05,E0068,transactions_history.csv,Completed,Mobile,TXN-04
+T0018603,C001966,2025-06-06 16:11:13,Loan Repayment,Mobile,-404.85,Completed,5.5,2025-06-06 16:16:43,D12,E0170,transactions_history.csv,Completed,Mobile,TXN-04
+T0019213,C001858,2025-06-11 16:58:33,Faster Payment,Mobile,-411.95,Completed,2.7,2025-06-11 17:01:15,D05,E0070,transactions_history.csv,Completed,Mobile,TXN-04
+T0019662,C002530,2025-06-15 19:53:01,Faster Payment,Phone,-5661.15,Completed,1.5,2025-06-15 19:54:31,D03,E0045,transactions_history.csv,Completed,Phone,TXN-04
+T0019799,C009663,2025-06-17 06:32:53,Loan Repayment,Online,-322.6,Completed,5.6,2025-06-17 06:38:29,D12,E0162,transactions_history.csv,Completed,Online,TXN-04
+T0020328,C000873,2025-06-20 12:35:46,Direct Debit,Mobile,-242.57,Completed,8.2,2025-06-20 12:43:58,D02,E0023,transactions_history.csv,Completed,Mobile,TXN-04
+T0021229,C002622,2025-06-27 10:55:58,Card Purchase,Mobile,-49.63,Completed,8.7,2025-06-27 11:04:40,D02,E0031,transactions_history.csv,Completed,Mobile,TXN-04
+T0021757,C009263,2025-07-01 17:56:55,Card Purchase,Online,-12.45,Completed,1.5,2025-07-01 17:58:25,D05,E0074,transactions_history.csv,Completed,Online,TXN-04
+T0024070,C004251,2025-07-21 12:03:18,International Payment,Mobile,-2227.8,Completed,5.7,2025-07-21 12:09:00,D02,E0020,transactions_history.csv,Completed,Mobile,TXN-04
+T0024091,C009976,2025-07-21 13:00:38,Faster Payment,Online,-11.71,Completed,3.1,2025-07-21 13:03:44,D03,E0033,transactions_history.csv,Completed,Online,TXN-04
+T0028585,C005020,2025-08-24 14:51:22,Card Purchase,Mobile,-123.62,Completed,4.7,2025-08-24 14:56:04,D11,E0159,transactions_history.csv,Completed,Mobile,TXN-04
+T0028770,C000055,2025-08-26 08:42:15,Faster Payment,Online,-142.83,Completed,2.9,2025-08-26 08:45:09,D04,E0054,transactions_history.csv,Completed,Online,TXN-04
+T0029171,C004475,2025-08-28 13:51:41,International Payment,Mobile,-1153.85,Completed,22.6,2025-08-28 14:14:17,D03,E0043,transactions_history.csv,Completed,Mobile,TXN-04
+T0029683,C003138,2025-09-02 10:52:44,Transfer,Branch,-518.22,Completed,3.1,2025-09-02 10:55:50,D02,E0028,transactions_history.csv,Completed,Branch,TXN-04
+T0030418,C001760,2025-09-08 06:35:28,Card Purchase,Online,-60.0,Completed,3.9,2025-09-08 06:39:22,D11,E0157,transactions_history.csv,Completed,Online,TXN-04
+T0030548,C002142,2025-09-08 16:55:57,Card Purchase,Online,-64.95,Completed,3.4,2025-09-08 16:59:21,D11,E0156,transactions_history.csv,Completed,Online,TXN-04
+T0032084,C004190,2025-09-19 13:45:16,Card Purchase,Mobile,-7.57,Completed,10.7,2025-09-19 13:55:58,D11,E0159,transactions_history.csv,Completed,mobile app,TXN-04
+T0032170,C004412,2025-09-20 11:28:53,Card Purchase,Mobile,-78.6,Failed,6.7,2025-09-20 11:35:35,D01,E0014,transactions_history.csv,Failed,Mobile,TXN-04
+T0032275,C000144,2025-09-21 14:51:27,Faster Payment,Mobile,-87.27,Completed,4.3,2025-09-21 14:55:45,D04,E0051,transactions_history.csv,Completed,Mobile,TXN-04
+T0032869,C009665,2025-09-25 13:57:23,Card Purchase,Mobile,-79.79,Completed,5.7,2025-09-25 14:03:05,D01,E0016,transactions_history.csv,Completed,Mobile,TXN-04
+T0033416,C003460,2025-09-30 07:30:38,Faster Payment,Branch,-81.17,Completed,5.0,2025-09-30 07:35:38,D01,E0010,transactions_history.csv,Completed,Branch,TXN-04
+T0034263,C002420,2025-10-06 10:37:18,Card Purchase,Mobile,-42.96,Completed,9.5,2025-10-06 10:46:48,D03,E0042,transactions_history.csv,Completed,Mobile,TXN-04
+T0034381,C002593,2025-10-07 06:43:15,Faster Payment,Mobile,-2210.91,Completed,2.3,2025-10-07 06:45:33,D03,E0038,transactions_history.csv,Completed,Mobile,TXN-04
+T0035168,C005232,2025-10-13 09:37:03,Loan Repayment,Mobile,-316.37,Failed,5.2,2025-10-13 09:42:15,D12,E0165,transactions_history.csv,Failed,Mobile,TXN-04
+T0035253,C003704,2025-10-13 15:23:24,Transfer,Online,-266.36,Completed,1.5,2025-10-13 15:24:54,D05,E0081,transactions_history.csv,Completed,Online,TXN-04
+T0035840,C007039,2025-10-17 10:26:09,Direct Debit,Branch,-127.43,Completed,7.1,2025-10-17 10:33:15,D05,E0076,transactions_history.csv,Completed,Branch,TXN-04
+T0035977,C009539,2025-10-17 18:48:28,Transfer,Branch,-6746.91,Completed,5.1,2025-10-17 18:53:34,D05,E0073,transactions_history.csv,Completed,Branch,TXN-04
+T0036600,C009784,2025-10-22 18:00:41,Card Purchase,Online,-32.66,Completed,2.4,2025-10-22 18:03:05,D03,E0034,transactions_history.csv,Completed,Online,TXN-04
+T0040090,C009281,2025-11-18 09:29:37,Faster Payment,Phone,-79.21,Completed,4.0,2025-11-18 09:33:37,D01,E0006,transactions_history.csv,Completed,Phone,TXN-04
+T0042383,C002386,2025-12-04 13:56:53,Faster Payment,Branch,-519.66,Completed,3.7,2025-12-04 14:00:35,D03,E0036,transactions_history.csv,Completed,Branch,TXN-04
+T0042766,C003834,2025-12-08 05:20:51,Faster Payment,Mobile,-19.2,Completed,5.7,2025-12-08 05:26:33,D05,E0074,transactions_history.csv,Completed,Mobile,TXN-04
+T0043437,C008550,2025-12-11 16:26:00,Card Purchase,Online,-22.19,Completed,2.4,2025-12-11 16:28:28,D03,E0046,transactions_history.csv,Completed,Online,TXN-04
+T0043599,C002834,2025-12-12 16:32:00,Direct Debit,Mobile,-30.21,Completed,1.6,2025-12-12 16:34:30,D04,E0057,transactions_history.csv,Completed,Mobile,TXN-04
+T0047422,C003523,2026-01-09 09:11:00,Loan Repayment,Online,-283.06,Completed,10.4,2026-01-09 09:22:21,D12,E0170,transactions_history.csv,Completed,Online,TXN-04
+T0047845,C003643,2026-01-12 15:31:04,International Payment,Mobile,-1099.9,Completed,5.6,2026-01-12 15:36:40,D01,E0001,transactions_history.csv,Completed,Mobile,TXN-04
+T0048245,C003173,2026-01-14 20:07:33,Card Purchase,Phone,-6.25,Completed,11.3,2026-01-14 20:18:51,D11,E0159,transactions_history.csv,Completed,Phone,TXN-04
+T0048342,C000795,2026-01-15 13:14:17,Faster Payment,Branch,-283.27,Completed,9.9,2026-01-15 13:24:11,D05,E0075,transactions_history.csv,Completed,Branch,TXN-04
+T0048984,C007761,2026-01-20 13:25:40,Transfer,Mobile,-351.3,Completed,1.9,2026-01-20 13:27:34,D03,E0034,transactions_history.csv,Completed,Mobile,TXN-04
+T0049024,C008999,2026-01-20 16:09:02,Transfer,Online,-144.26,Completed,1.4,2026-01-20 16:10:26,D04,E0050,transactions_history.csv,Completed,ONLINE,TXN-04
+T0049234,C002095,2026-01-22 06:52:54,Faster Payment,Online,-7016.44,Completed,1.3,2026-01-22 06:54:12,D01,E0014,transactions_history.csv,Success,Online,TXN-04
+T0049600,C002372,2026-01-24 12:53:29,Faster Payment,Phone,-59.05,Completed,4.7,2026-01-24 12:58:11,D03,E0045,transactions_history.csv,Completed,Phone,TXN-04
+T0049714,C000833,2026-01-26 08:34:40,Card Purchase,Phone,-249.56,Completed,5.6,2026-01-26 08:40:16,D03,E0037,transactions_history.csv,Completed,Phone,TXN-04
+T0051581,C002863,2026-02-07 11:38:27,Transfer,Online,-165.07,Completed,2.1,2026-02-07 11:40:33,D04,E0059,transactions_history.csv,Completed,Online,TXN-04
+T0052047,C002457,2026-02-11 09:57:28,Faster Payment,Mobile,-563.71,Completed,1.8,2026-02-11 09:59:16,D02,E0032,transactions_history.csv,Completed,Mobile,TXN-04
+T0052682,C005001,2026-02-16 09:06:03,Transfer,Mobile,-909.71,Completed,1.7,2026-02-16 09:07:45,D03,E0043,transactions_history.csv,Completed,Mobile,TXN-04
+T0052924,C002727,2026-02-17 12:54:19,Card Purchase,Online,-80.03,Completed,7.8,2026-02-17 13:02:07,D11,E0157,transactions_history.csv,Completed,Online,TXN-04
+T0053435,C007682,2026-02-20 12:04:00,Transfer,Phone,-48.92,Completed,8.3,2026-02-20 12:12:41,D02,E0024,transactions_history.csv,Completed,Phone,TXN-04
+T0053617,C001387,2026-02-21 17:01:29,Card Purchase,Online,-21.97,Completed,3.4,2026-02-21 17:04:53,D05,E0074,transactions_history.csv,Completed,Online,TXN-04
+T0055457,C002890,2026-03-06 12:17:42,Card Purchase,Mobile,-7.87,Completed,3.4,2026-03-06 12:21:06,D04,E0060,transactions_history.csv,Completed,Mobile,TXN-04
+T0055659,C000182,2026-03-08 12:04:03,Card Purchase,Online,-4.86,Completed,2.2,2026-03-08 12:06:15,D11,E0157,transactions_history.csv,Completed,Online,TXN-04
+T0055674,C008012,2026-03-08 13:45:37,Faster Payment,Mobile,-29.4,Completed,2.0,2026-03-08 13:47:37,D03,E0040,transactions_history.csv,Completed,Mobile,TXN-04
+T0056125,C001455,2026-03-11 13:14:47,Transfer,Phone,-241.95,Completed,1.4,2026-03-11 13:16:11,D04,E0053,transactions_history.csv,Completed,Phone,TXN-04
+T0056687,C002456,2026-03-15 12:43:00,Faster Payment,Phone,-58.75,Completed,1.3,2026-03-15 12:44:37,D02,E0020,transactions_history.csv,Completed,Phone,TXN-04
+T0059299,C002895,2026-04-01 13:49:38,Faster Payment,Mobile,-32.43,Completed,1.0,2026-04-01 13:50:38,D02,E0032,transactions_history.csv,Completed ,Mobile,TXN-04
+T0059308,C003182,2026-04-01 14:13:24,Card Purchase,Mobile,-244.53,Completed,4.5,2026-04-01 14:17:54,D11,E0158,transactions_history.csv,Completed,Mobile,TXN-04
+T0062546,C007447,2026-04-23 13:22:53,Faster Payment,Mobile,-25.75,Completed,2.0,2026-04-23 13:24:53,D05,E0077,transactions_history.csv,Completed,Mobile,TXN-04
+T0063020,C009466,2026-04-27 10:49:07,Card Purchase,Mobile,-130.72,Completed,3.5,2026-04-27 10:52:37,D02,E0027,transactions_history.csv,Completed,Mobile,TXN-04
+T0063866,C003660,2026-05-01 19:30:35,Direct Debit,Mobile,-251.25,Completed,3.7,2026-05-01 19:34:17,D03,E0043,transactions_history.csv,Completed,MOBILE,TXN-04
+T0064920,C004093,2026-05-08 16:22:50,International Payment,Branch,-34111.34,Failed,11.7,2026-05-08 16:34:32,D04,E0056,transactions_history.csv,Failed,Branch,TXN-04
+T0067971,C004595,2026-05-29 14:46:05,Transfer,Online,-52548.73,Completed,5.6,2026-05-29 14:51:41,D04,E0053,transactions_history.csv,Completed,Online,TXN-04
+T0068818,C004793,2026-06-04 13:09:00,Faster Payment,Mobile,-1458.01,Completed,2.9,2026-06-04 13:12:06,D02,E0018,transactions_history.csv,Completed,Mobile,TXN-04
+T0069097,C006237,2026-06-05 17:55:53,Direct Debit,Mobile,-450.08,Completed,2.8,2026-06-05 17:58:41,D02,E0018,transactions_history.csv,Completed,Mobile App,TXN-04
+T0071089,C007812,2026-06-18 13:21:00,Transfer,Online,-1308.86,Completed,4.2,2026-06-18 13:25:30,D05,E0076,transactions_history.csv,Completed,Online,TXN-04
+T0071976,C003636,2026-06-24 12:26:25,Direct Debit,Branch,-50.87,Completed,3.5,2026-06-24 12:29:55,D02,E0022,transactions_history.csv,Completed,Branch,TXN-04
+T0073188,,2026-07-02 11:13:38,Faster Payment,Online,-210.57,Completed,2.9,2026-07-02 11:16:32,D05,E0069,transactions_history.csv,Completed,Online,TXN-04
+T0073860,C000872,2026-07-07 06:12:00,Transfer,Phone,-862.83,Completed,4.9,2026-07-07 06:16:54,D04,E0051,transactions_history.csv,Completed,Phone,TXN-04
+T0074168,C003350,2026-07-08 16:22:00,Card Purchase,Mobile,-149.87,Completed,2.8,2026-07-08 16:25:23,D02,E0023,transactions_history.csv,Completed,Mobile,TXN-04
+T0075980,C000835,2026-07-20 16:16:52,Faster Payment,Mobile,-387.91,Completed,3.5,2026-07-20 16:20:22,D01,E0006,transactions_history.csv,Completed,Mobile,TXN-04
+T0076227,C008445,2026-07-22 09:11:19,Faster Payment,Mobile,-20.14,Completed,5.5,2026-07-22 09:16:49,D04,E0049,transactions_history.csv,Completed,Mobile,TXN-04
+T0076337,C003674,2026-07-22 15:19:28,Faster Payment,Online,-325.97,Completed,3.0,2026-07-22 15:22:28,D04,E0061,transactions_history.csv,Completed,Online,TXN-04
+T0076352,C001354,2026-07-22 16:07:00,Card Purchase,Mobile,-688.76,Completed,2.0,2026-07-22 16:09:59,D02,E0029,transactions_history.csv,Completed ,Mobile,TXN-04
+T0077463,C002529,2026-07-29 16:16:08,Faster Payment,Online,-466.7,Completed,5.9,2026-07-29 16:22:02,D04,E0063,transactions_history.csv,Completed,Online,TXN-04
+T0077957,C005307,2026-08-02 12:05:16,Card Purchase,Mobile,-100.24,Completed,4.3,2026-08-02 12:09:34,D11,E0154,transactions_history.csv,COMPLETE,Mobile,TXN-04
+T0079671,C009206,2026-08-12 14:43:50,International Payment,Online,-2156.39,Completed,7.7,2026-08-12 14:51:32,D05,E0080,transactions_history.csv,Completed,Online,TXN-04
+T0080680,C003891,2026-08-19 13:20:23,Direct Debit,Branch,-59.24,Completed,5.4,2026-08-19 13:25:47,D02,E0025,transactions_history.csv,Completed,Branch,TXN-04
+T0081219,C002917,2026-08-23 08:25:06,Card Purchase,Phone,-29.98,Completed,4.7,2026-08-23 08:29:48,D02,E0031,transactions_history.csv,Completed,Phone,TXN-04
+T0081448,C001852,2026-08-24 16:15:23,Direct Debit,Online,-54.63,Completed,3.8,2026-08-24 16:19:11,D05,E0068,transactions_history.csv,Success,Online,TXN-04
+T0082036,C001038,2026-08-27 19:10:26,Card Purchase,Mobile,-56.52,Completed,5.0,2026-08-27 19:15:26,D11,E0152,transactions_history.csv,Completed,Mobile,TXN-04
+T0082540,C006739,2026-08-31 14:00:56,Transfer,Mobile,-2217.05,Completed,4.5,2026-08-31 14:05:26,D03,E0039,transactions_history.csv,Completed,Mobile,TXN-04
+T0082792,C005871,2026-09-01 19:13:46,Card Purchase,Mobile,-56.34,Completed,6.8,2026-09-01 19:20:34,D04,E0054,transactions_history.csv,Completed,Mobile,TXN-04
+T0082962,C002023,2026-09-02 15:34:04,Faster Payment,Mobile,-1034.13,Completed,4.7,2026-09-02 15:38:46,D04,E0062,transactions_history.csv,Completed,Mobile,TXN-04
+T0083360,C006305,2026-09-04 18:17:36,Transfer,Mobile,-116.64,Completed,2.0,2026-09-04 18:19:36,D05,E0070,transactions_history.csv,Completed,Mobile,TXN-04
+T0083540,C003874,2026-09-06 16:30:00,Faster Payment,Online,-245.19,Completed,7.8,2026-09-06 16:38:27,D04,E0061,transactions_history.csv,Completed,Online,TXN-04
+T0084299,C003236,2026-09-10 13:28:00,International Payment,Mobile,-470.65,Completed,25.4,2026-09-10 13:54:11,D01,E0006,transactions_history.csv,Completed,Mobile,TXN-04
+T0084880,C005915,2026-09-14 13:47:49,Faster Payment,Mobile,-70.33,Completed,12.3,2026-09-14 14:00:07,D03,E0035,transactions_history.csv,Completed,Mobile,TXN-04
+T0085600,C005086,2026-09-18 10:47:07,Faster Payment,Branch,-907.25,Completed,14.9,2026-09-18 11:02:01,D01,E0012,transactions_history.csv,Completed,Branch,TXN-04
+T0086839,C007606,2026-09-25 14:06:03,Card Purchase,Mobile,-49.78,Completed,2.9,2026-09-25 14:08:57,D11,E0158,transactions_history.csv,Completed,Mobile App,TXN-04
+T0088598,C005832,2026-10-06 14:15:20,Transfer,Phone,-99.71,Completed,1.3,2026-10-06 14:16:38,D02,E0025,transactions_history.csv,Completed,Phone,TXN-04
+T0088744,C003950,2026-10-07 12:28:58,Faster Payment,Mobile,-59.04,Completed,2.7,2026-10-07 12:31:40,D02,E0023,transactions_history.csv,Completed,Mobile,TXN-04
+T0088951,C000978,2026-10-08 13:47:12,Loan Repayment,Online,-438.72,Completed,5.6,2026-10-08 13:52:48,D12,E0169,transactions_history.csv,Completed,Online,TXN-04
+T0089526,C004741,2026-10-12 12:56:06,Card Purchase,Mobile,-48.19,Completed,3.8,2026-10-12 12:59:54,D04,E0057,transactions_history.csv,Completed,Mobile,TXN-04
+T0090628,C002701,2026-10-19 11:35:40,Direct Debit,Online,-41.81,Completed,7.3,2026-10-19 11:42:58,D01,E0003,transactions_history.csv,Completed,Online,TXN-04
+T0091286,C000908,2026-10-22 13:45:12,Faster Payment,Mobile,-92.62,Completed,2.4,2026-10-22 13:47:36,D03,E0046,transactions_history.csv,Completed,Mobile,TXN-04
+T0091344,C002817,2026-10-22 16:31:26,Faster Payment,Mobile,-87.69,Completed,3.4,2026-10-22 16:34:50,D05,E0070,transactions_history.csv,completed,Mobile,TXN-04
+T0091371,C001466,2026-10-22 21:10:16,Faster Payment,Online,-893.32,Completed,5.1,2026-10-22 21:15:22,D01,E0015,transactions_history.csv,Completed,Online,TXN-04
+T0093063,C009029,2026-11-02 15:56:22,Faster Payment,Mobile,-614.25,Completed,5.9,2026-11-02 16:02:16,D01,E0011,transactions_history.csv,Completed,Mobile,TXN-04
+T0094278,C006218,2026-11-10 10:48:18,Card Purchase,Mobile,-55.81,Completed,7.4,2026-11-10 10:55:42,D03,E0047,transactions_history.csv,Completed,Mobile,TXN-04
+T0094533,C006693,2026-11-11 12:27:32,Transfer,Mobile,-1095.74,Completed,3.4,2026-11-11 12:30:56,D02,E0024,transactions_history.csv,Completed,Mobile,TXN-04
+T0097457,C006131,2026-11-28 09:55:35,Direct Debit,Online,-41.92,Completed,6.4,2026-11-28 10:01:59,D01,E0014,transactions_history.csv,Completed,Online,TXN-04
+T0098308,C007136,2026-12-03 13:23:00,Card Purchase,Online,-13.31,Completed,4.5,2026-12-03 13:27:47,D11,E0159,transactions_history.csv,Completed,Online,TXN-04
+T0098711,C006465,2026-12-06 14:06:34,Faster Payment,Online,-33.29,Completed,3.9,2026-12-06 14:10:28,D02,E0026,transactions_history.csv,Completed,Online,TXN-04
+T0098838,C006913,2026-12-07 11:58:47,Faster Payment,Online,-318.29,Completed,12.0,2026-12-07 12:10:47,D01,E0009,transactions_2026-12-07_to_2026-12-13.csv,Completed,Online,TXN-04
+T0099494,C006903,2026-12-10 12:41:55,Card Purchase,Mobile,-45.69,Completed,14.9,2026-12-10 12:56:49,D01,E0012,transactions_2026-12-07_to_2026-12-13.csv,Completed,Mobile,TXN-04

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+# Large regenerable artefacts: rebuild with scripts/generate_data.py + run_pipeline.py
+data/warehouse/*.duckdb
+data/tableau/tableau_transactions.csv
+data/raw/transactions_history.csv

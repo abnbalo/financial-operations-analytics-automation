@@ -1,0 +1,11 @@
+dept_name,function,total_cost_gbp,avg_monthly_cost_gbp,monthly_budget_gbp,variance_to_budget,cost_rank,share_of_total
+Payments Operations - North,Payments Operations,1757909.0,76431.0,76100.0,0.004,1,0.089
+Payments Operations - East,Payments Operations,1632109.0,70961.0,75800.0,-0.064,2,0.083
+Payments Operations - South,Payments Operations,1630180.0,70877.0,69300.0,0.023,3,0.082
+Payments Operations - West,Payments Operations,1589822.0,69123.0,76800.0,-0.1,4,0.08
+Payments Operations - Central,Payments Operations,1575264.0,68490.0,69000.0,-0.007,5,0.08
+Customer Service - Central,Customer Service,1363700.0,59291.0,63100.0,-0.06,6,0.069
+Customer Service - North,Customer Service,1348248.0,58619.0,65500.0,-0.105,7,0.068
+Customer Service - South,Customer Service,1331257.0,57881.0,64200.0,-0.098,8,0.067
+Customer Service - West,Customer Service,1317098.0,57265.0,59300.0,-0.034,9,0.067
+Customer Service - East,Customer Service,1308124.0,56875.0,64500.0,-0.118,10,0.066

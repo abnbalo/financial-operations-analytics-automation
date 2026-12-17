@@ -1,0 +1,3 @@
+run_id,status,seconds_total,1_extract,2_clean_validate_transform,3_load,4_export,5_report
+20261217_224754,SUCCESS,2.765,0.568,0.865,0.524,0.76,0.025
+20261217_224800,SUCCESS,2.919,0.621,0.929,0.529,0.789,0.028

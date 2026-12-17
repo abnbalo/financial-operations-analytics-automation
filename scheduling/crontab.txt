@@ -1,0 +1,2 @@
+# FinServe weekly pipeline: Mondays 07:00. Add with `crontab -e` and edit the path.
+0 7 * * 1 cd /path/to/financial-operations-analytics-automation && /usr/bin/python3 run_pipeline.py >> logs/cron.log 2>&1 || echo "$(date) pipeline failed" >> logs/scheduler_failures.txt

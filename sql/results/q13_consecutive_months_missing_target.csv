@@ -1,0 +1,8 @@
+dept_name,longest_run_months,run_start,run_end,still_ongoing
+Customer Service - West,23,2025-01-01,2026-11-01,True
+Payments Operations - North,5,2026-07-01,2026-11-01,True
+Lending Operations,3,2026-09-01,2026-11-01,True
+Customer Service - Central,1,2025-10-01,2025-10-01,False
+Customer Service - East,1,2025-08-01,2025-08-01,False
+Customer Service - South,1,2025-06-01,2025-06-01,False
+Customer Service - North,1,2026-04-01,2026-04-01,False

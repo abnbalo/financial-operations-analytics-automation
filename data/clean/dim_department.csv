@@ -1,0 +1,21 @@
+dept_id,dept_name,function,region,planned_headcount,processing_sla_minutes,monthly_budget_gbp,sla_target_pct
+D01,Payments Operations - North,Payments Operations,North,30,15,76100.0,90.0
+D02,Payments Operations - South,Payments Operations,South,30,15,69300.0,90.0
+D03,Payments Operations - East,Payments Operations,East,30,15,75800.0,90.0
+D04,Payments Operations - West,Payments Operations,West,30,15,76800.0,90.0
+D05,Payments Operations - Central,Payments Operations,Central,30,15,69000.0,90.0
+D06,Customer Service - North,Customer Service,North,25,,65500.0,90.0
+D07,Customer Service - South,Customer Service,South,25,,64200.0,90.0
+D08,Customer Service - East,Customer Service,East,25,,64500.0,90.0
+D09,Customer Service - West,Customer Service,West,25,,59300.0,90.0
+D10,Customer Service - Central,Customer Service,Central,25,,63100.0,90.0
+D11,Card Operations,Card Operations,Central,18,12,41700.0,90.0
+D12,Lending Operations,Lending Operations,Central,16,20,36600.0,90.0
+D13,Fraud & Disputes,Fraud & Disputes,Central,14,15,34900.0,90.0
+D14,Compliance,Compliance,Central,8,,19500.0,90.0
+D15,Finance,Finance,Central,6,,15700.0,90.0
+D16,IT Operations,Technology,Central,10,,22800.0,90.0
+D17,Human Resources,Support Function,Central,4,,10000.0,90.0
+D18,Treasury,Finance,Central,4,,9400.0,90.0
+D19,Risk Management,Compliance,Central,6,,14000.0,90.0
+D20,Marketing,Support Function,Central,4,,10500.0,90.0

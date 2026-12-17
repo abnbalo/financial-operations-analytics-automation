@@ -1,0 +1,200 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.fs { font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.fs h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-xs); }
+.fs h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-xl) 0 var(--cds-gap-sm); }
+.fs h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0 0 2px; }
+.fs-sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0 0 var(--cds-gap-md); }
+.fs-take { font-size: var(--cds-font-size-body); line-height: 1.55; max-width: 72ch; margin: 0 0 var(--cds-gap-md); }
+.fs-take b { font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+.fs-tabs { display: flex; gap: var(--cds-gap-xs); flex-wrap: wrap; border-bottom: 1px solid var(--color-border-line); margin: var(--cds-gap-md) 0 var(--cds-gap-md); }
+.fs-tab { font: inherit; background: none; border: 0; border-bottom: 2px solid transparent; padding: var(--cds-pad-sm) var(--cds-pad-md); color: var(--color-fg-muted); cursor: pointer; }
+.fs-tab[aria-selected="true"] { color: var(--color-fg); border-bottom-color: var(--color-fg); }
+.fs-tab:focus-visible, .fs-leg button:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+.fs-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-md); }
+.fs-card, .fs-panel { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+.fs-card .lbl { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.fs-card .val { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin: 4px 0 2px; white-space: nowrap; }
+.fs-card .chg { font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; color: var(--color-fg-muted); }
+.fs-good { color: var(--color-ok) !important; } .fs-bad { color: var(--color-bad) !important; }
+.fs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: var(--cds-gap-md); margin-top: var(--cds-gap-md); }
+.fs-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-sm); }
+.fs-chart { position: relative; min-height: 240px; width: 100%; }
+.fs-chart svg { display: block; width: 100%; overflow: visible; }
+.fs-chart text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+.fs-chart .grid line { stroke: var(--cds-chart-grid); } .fs-chart .domain { stroke: var(--cds-chart-axis); }
+.fs-chart .tick line { stroke: var(--cds-chart-grid); }
+.fs-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 9px; font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 5; display: none; }
+.fs-tip .t { color: var(--cds-text-secondary); }
+.fs-leg { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 0 0 6px; }
+.fs-leg button { font: inherit; font-size: var(--cds-font-size-caption); background: none; border: 0; padding: 2px 0; cursor: pointer; color: var(--color-fg); display: inline-flex; align-items: center; gap: 5px; }
+.fs-leg button[aria-pressed="true"] { text-decoration: underline; }
+.fs-leg i { width: 12px; height: 3px; border-radius: 2px; display: inline-block; }
+.fs-tblwrap { overflow-x: auto; }
+.fs table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.fs th, .fs td { text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.fs th:first-child, .fs td:first-child { text-align: left; }
+.fs th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+.fs details { margin-top: var(--cds-gap-xl); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.fs details li { margin: 3px 0; }
+.fs-err { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
+@media print { .fs-tabs { display: none; } .fs-sec + .fs-sec { break-before: page; } .fs-sec[hidden] { display: block !important; } }
+</style>
+
+<div class="fs">
+  <h1 id="title">FinServe Solutions — Operations Performance</h1>
+  <p class="fs-sub">Synthetic data for a fictional company · produced by the project's automated pipeline · latest complete month: <span data-draw="month" data-source="headline" data-field="month_label" data-row="0" class="dash-skeleton">—</span></p>
+
+  <p class="fs-take" id="takeaway">In <span data-draw="month" data-source="headline" data-field="month_label" data-row="0">—</span> FinServe processed <b data-draw="h_txn" data-source="headline" data-field="transactions" data-row="0">—</b> transactions at a <b data-draw="h_succ" data-source="headline" data-field="success_rate" data-row="0">—</b> success rate. <b data-draw="h_region" data-source="headline" data-field="top_region" data-row="0">—</b> has the highest failure rate over the last three months, <b data-draw="h_rrate" data-source="headline" data-field="top_rate" data-row="0">—</b> against <b data-draw="h_rest" data-source="headline" data-field="rest_rate" data-row="0">—</b> elsewhere, and <b data-draw="h_cs" data-source="headline" data-field="worst_cs" data-row="0">—</b> has the lowest service SLA compliance over six months at <b data-draw="h_cssla" data-source="headline" data-field="worst_cs_sla" data-row="0">—</b> against a 90% target.</p>
+
+  <div class="fs-tabs" role="tablist" id="tabs">
+    <button class="fs-tab" role="tab" aria-selected="true" data-tab="executive" id="tab-executive">A · Executive performance</button>
+    <button class="fs-tab" role="tab" aria-selected="false" data-tab="operations" id="tab-operations">B · Operational efficiency</button>
+    <button class="fs-tab" role="tab" aria-selected="false" data-tab="service" id="tab-service">C · Customer service</button>
+  </div>
+
+  <!-- ============================== A: EXECUTIVE ============================== -->
+  <section class="fs-sec" id="executive" role="tabpanel" aria-labelledby="tab-executive">
+    <p class="fs-note">Audience: senior management. Cards show the latest complete month, with the change against the month before.</p>
+    <div class="fs-cards" id="exec-cards">
+      <div class="fs-card" id="card-txn" data-embeddable><div class="lbl">Total transactions</div><div class="val" data-draw="kv" data-source="exec_cards" data-field="current" data-where="kpi=transactions">—</div><div class="chg" data-draw="kc" data-source="exec_cards" data-field="change" data-where="kpi=transactions">—</div></div>
+      <div class="fs-card" id="card-succ" data-embeddable><div class="lbl">Transaction success rate</div><div class="val" data-draw="kv" data-source="exec_cards" data-field="current" data-where="kpi=success_rate">—</div><div class="chg" data-draw="kc" data-source="exec_cards" data-field="change" data-where="kpi=success_rate">—</div></div>
+      <div class="fs-card" id="card-cost" data-embeddable><div class="lbl">Total operating cost</div><div class="val" data-draw="kv" data-source="exec_cards" data-field="current" data-where="kpi=operating_cost_gbp">—</div><div class="chg" data-draw="kc" data-source="exec_cards" data-field="change" data-where="kpi=operating_cost_gbp">—</div></div>
+      <div class="fs-card" id="card-csat" data-embeddable><div class="lbl">Customer satisfaction (CSAT 4–5)</div><div class="val" data-draw="kv" data-source="exec_cards" data-field="current" data-where="kpi=csat_rate">—</div><div class="chg" data-draw="kc" data-source="exec_cards" data-field="change" data-where="kpi=csat_rate">—</div></div>
+      <div class="fs-card" id="card-psla" data-embeddable><div class="lbl">Processing SLA compliance</div><div class="val" data-draw="kv" data-source="exec_cards" data-field="current" data-where="kpi=processing_sla_rate">—</div><div class="chg" data-draw="kc" data-source="exec_cards" data-field="change" data-where="kpi=processing_sla_rate">—</div></div>
+      <div class="fs-card" id="card-ssla" data-embeddable><div class="lbl">Service SLA compliance</div><div class="val" data-draw="kv" data-source="exec_cards" data-field="current" data-where="kpi=service_sla_rate">—</div><div class="chg" data-draw="kc" data-source="exec_cards" data-field="change" data-where="kpi=service_sla_rate">—</div></div>
+      <div class="fs-card" id="card-growth" data-embeddable><div class="lbl">Monthly volume growth</div><div class="val" data-draw="kv" data-source="exec_cards" data-field="current" data-where="kpi=txn_growth_mom">—</div><div class="chg" data-draw="kc" data-source="exec_cards" data-field="change" data-where="kpi=txn_growth_mom">—</div></div>
+    </div>
+
+    <div class="fs-grid">
+      <div class="fs-panel" id="exec-volume" data-embeddable>
+        <h3>Monthly transactions</h3><p class="fs-note">Complete months only.</p>
+        <div class="fs-chart" data-draw="ch_volume" data-source="kpi_monthly"></div>
+      </div>
+      <div class="fs-panel" id="exec-rates" data-embeddable>
+        <h3>Service-level and quality rates by month</h3><p class="fs-note">Share of transactions or requests meeting each standard.</p>
+        <div class="fs-chart" data-draw="ch_rates" data-source="kpi_monthly"></div>
+      </div>
+      <div class="fs-panel" id="exec-regions" data-embeddable>
+        <h3>Regional ranking: transaction failure rate</h3><p class="fs-note">Last three complete months. Line marks the 2.5% target.</p>
+        <div class="fs-chart" data-draw="ch_region_rank" data-source="region_rank"></div>
+      </div>
+      <div class="fs-panel" id="exec-costs" data-embeddable>
+        <h3>Operating cost growth by category</h3><p class="fs-note">Jun–Nov 2026 against Jun–Nov 2025. Line marks transaction volume growth over the same months.</p>
+        <div class="fs-chart" data-draw="ch_cost_growth" data-source="cost_growth"></div>
+      </div>
+    </div>
+
+    <div class="fs-panel" style="margin-top: var(--cds-gap-md)" id="exec-depts" data-embeddable>
+      <h3>Department comparison (processing departments, last six complete months)</h3>
+      <p class="fs-note">Targets: failure rate ≤ 2.5%, processing SLA ≥ 95%. Cost per transaction uses each department's full operating cost.</p>
+      <div class="fs-tblwrap">
+        <table data-source="dept_6m" data-row-key="dept_name">
+          <thead><tr><th data-field="dept_name">Department</th><th data-field="transactions">Transactions</th><th data-field="failure_rate">Failure rate</th><th data-field="processing_sla_rate">Processing SLA</th><th data-field="avg_processing_minutes">Avg minutes</th><th data-field="cost_per_txn_gbp">Cost / txn</th><th data-field="txns_per_fte">Txns / FTE / month</th></tr></thead>
+          <tbody data-draw="tb_depts"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== B: OPERATIONS ============================== -->
+  <section class="fs-sec" id="operations" role="tabpanel" aria-labelledby="tab-operations" hidden>
+    <p class="fs-note">Audience: operations managers. Cards show the latest complete month against the month before; outstanding transactions are those still pending today.</p>
+    <div class="fs-cards" id="ops-cards">
+      <div class="fs-card" id="card-apt" data-embeddable><div class="lbl">Average processing time</div><div class="val" data-draw="kv" data-source="ops_cards" data-field="current" data-where="kpi=avg_processing_minutes">—</div><div class="chg" data-draw="kc" data-source="ops_cards" data-field="change" data-where="kpi=avg_processing_minutes">—</div></div>
+      <div class="fs-card" id="card-failed" data-embeddable><div class="lbl">Failed transactions</div><div class="val" data-draw="kv" data-source="ops_cards" data-field="current" data-where="kpi=failed">—</div><div class="chg" data-draw="kc" data-source="ops_cards" data-field="change" data-where="kpi=failed">—</div></div>
+      <div class="fs-card" id="card-err" data-embeddable><div class="lbl">Processing error rate</div><div class="val" data-draw="kv" data-source="ops_cards" data-field="current" data-where="kpi=failure_rate">—</div><div class="chg" data-draw="kc" data-source="ops_cards" data-field="change" data-where="kpi=failure_rate">—</div></div>
+      <div class="fs-card" id="card-cpt" data-embeddable><div class="lbl">Operating cost per transaction</div><div class="val" data-draw="kv" data-source="ops_cards" data-field="current" data-where="kpi=cost_per_completed_txn_gbp">—</div><div class="chg" data-draw="kc" data-source="ops_cards" data-field="change" data-where="kpi=cost_per_completed_txn_gbp">—</div></div>
+      <div class="fs-card" id="card-out" data-embeddable><div class="lbl">Outstanding (pending) transactions</div><div class="val" data-draw="kv" data-source="ops_cards" data-field="current" data-where="kpi=pending">—</div><div class="chg">awaiting processing now</div></div>
+      <div class="fs-card" id="card-prod" data-embeddable><div class="lbl">Transactions per FTE (processing depts)</div><div class="val" data-draw="kv" data-source="ops_cards" data-field="current" data-where="kpi=txns_per_fte">—</div><div class="chg" data-draw="kc" data-source="ops_cards" data-field="change" data-where="kpi=txns_per_fte">—</div></div>
+    </div>
+
+    <div class="fs-grid">
+      <div class="fs-panel" id="ops-time" data-embeddable>
+        <h3>Average processing time by region (minutes)</h3><p class="fs-note">Complete months. Press a region to keep it highlighted.</p>
+        <div class="fs-chart" data-draw="ch_region_time" data-source="kpi_region_monthly"></div>
+      </div>
+      <div class="fs-panel" id="ops-errors" data-embeddable>
+        <h3>Error (failure) rate by region</h3><p class="fs-note">Complete months. Dashed line marks the 2.5% target.</p>
+        <div class="fs-chart" data-draw="ch_region_fail" data-source="kpi_region_monthly"></div>
+      </div>
+    </div>
+    <div class="fs-panel" style="margin-top: var(--cds-gap-md)" id="ops-heatmap" data-embeddable>
+      <h3>Department performance heatmap: processing SLA compliance</h3><p class="fs-note">Last twelve complete months. Red cells fall short of the 95% target; darker is further below.</p>
+      <div class="fs-chart" data-draw="ch_heatmap" data-source="kpi_dept_monthly"></div>
+    </div>
+    <div class="fs-grid">
+      <div class="fs-panel" id="ops-scatter" data-embeddable>
+        <h3>Cost versus productivity</h3><p class="fs-note">Processing departments, last six complete months. Lower right is cheaper and more productive.</p>
+        <div class="fs-chart" data-draw="ch_scatter" data-source="dept_6m"></div>
+      </div>
+      <div class="fs-panel" id="ops-bottleneck" data-embeddable>
+        <h3>Transaction bottlenecks: exception mix, Jun–Dec 2026</h3><p class="fs-note">Share of processing exceptions by type, North against the other regions.</p>
+        <div class="fs-chart" data-draw="ch_exc" data-source="exc_mix"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== C: SERVICE ============================== -->
+  <section class="fs-sec" id="service" role="tabpanel" aria-labelledby="tab-service" hidden>
+    <p class="fs-note">Audience: customer experience managers. Cards show the latest complete month against the month before; open complaints are all complaints still open today.</p>
+    <div class="fs-cards" id="cs-cards">
+      <div class="fs-card" id="card-req" data-embeddable><div class="lbl">Total service requests</div><div class="val" data-draw="kv" data-source="cs_cards" data-field="current" data-where="kpi=service_requests">—</div><div class="chg" data-draw="kc" data-source="cs_cards" data-field="change" data-where="kpi=service_requests">—</div></div>
+      <div class="fs-card" id="card-res" data-embeddable><div class="lbl">Average resolution time</div><div class="val" data-draw="kv" data-source="cs_cards" data-field="current" data-where="kpi=avg_resolution_hours">—</div><div class="chg" data-draw="kc" data-source="cs_cards" data-field="change" data-where="kpi=avg_resolution_hours">—</div></div>
+      <div class="fs-card" id="card-breach" data-embeddable><div class="lbl">SLA breaches</div><div class="val" data-draw="kv" data-source="cs_cards" data-field="current" data-where="kpi=sla_breaches">—</div><div class="chg" data-draw="kc" data-source="cs_cards" data-field="change" data-where="kpi=sla_breaches">—</div></div>
+      <div class="fs-card" id="card-open" data-embeddable><div class="lbl">Open complaints</div><div class="val" data-draw="kv" data-source="cs_cards" data-field="current" data-where="kpi=open_complaints">—</div><div class="chg">open or in progress now</div></div>
+      <div class="fs-card" id="card-csat2" data-embeddable><div class="lbl">Customer satisfaction (CSAT 4–5)</div><div class="val" data-draw="kv" data-source="cs_cards" data-field="current" data-where="kpi=csat_rate">—</div><div class="chg" data-draw="kc" data-source="cs_cards" data-field="change" data-where="kpi=csat_rate">—</div></div>
+      <div class="fs-card" id="card-esc" data-embeddable><div class="lbl">Complaint escalation rate</div><div class="val" data-draw="kv" data-source="cs_cards" data-field="current" data-where="kpi=complaint_escalation_rate">—</div><div class="chg" data-draw="kc" data-source="cs_cards" data-field="change" data-where="kpi=complaint_escalation_rate">—</div></div>
+    </div>
+
+    <div class="fs-grid">
+      <div class="fs-panel" id="cs-complaints" data-embeddable>
+        <h3>Complaint trend</h3><p class="fs-note">Complaints opened per month, complete months.</p>
+        <div class="fs-chart" data-draw="ch_complaints" data-source="kpi_monthly"></div>
+      </div>
+      <div class="fs-panel" id="cs-sla" data-embeddable>
+        <h3>SLA compliance by service team</h3><p class="fs-note">Requests resolved within their priority SLA. Dashed line marks the 90% target.</p>
+        <div class="fs-chart" data-draw="ch_cs_sla" data-source="kpi_service_dept_monthly"></div>
+      </div>
+      <div class="fs-panel" id="cs-resolution" data-embeddable>
+        <h3>Average resolution time (hours)</h3><p class="fs-note">Resolved requests, complete months.</p>
+        <div class="fs-chart" data-draw="ch_resolution" data-source="kpi_monthly"></div>
+      </div>
+      <div class="fs-panel" id="cs-regions" data-embeddable>
+        <h3>Regional comparison: service SLA, last six complete months</h3><p class="fs-note">Line marks the 90% target.</p>
+        <div class="fs-chart" data-draw="ch_cs_rank" data-source="cs_6m"></div>
+      </div>
+    </div>
+    <div class="fs-panel" style="margin-top: var(--cds-gap-md)" id="cs-categories" data-embeddable>
+      <h3>Service request categories, last twelve complete months</h3>
+      <div class="fs-tblwrap">
+        <table data-source="cat_12m" data-row-key="category">
+          <thead><tr><th data-field="category">Category</th><th data-field="requests">Requests</th><th data-field="escalation_rate">Escalation rate</th><th data-field="sla_breach_rate">SLA breach rate</th><th data-field="avg_resolution_hours">Avg resolution (hrs)</th><th data-field="csat_rate">CSAT 4–5</th></tr></thead>
+          <tbody data-draw="tb_cats"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <details id="definitions">
+    <summary>KPI definitions</summary>
+    <ul>
+      <li><b>Success rate</b>: completed transactions ÷ finalised transactions (pending excluded). Failure (error) rate is failed ÷ finalised.</li>
+      <li><b>Processing SLA</b>: share of finalised transactions processed within the department's target (Payments 15 min, Card 12, Fraud & Disputes 15, Lending 20).</li>
+      <li><b>Service SLA</b>: share of resolved requests closed within the priority target (Critical 4 h, High 24 h, Medium 48 h, Low 72 h). Requests with invalid timestamps are excluded.</li>
+      <li><b>CSAT</b>: share of survey responses scoring 4 or 5 out of 5.</li>
+      <li><b>Operating cost</b>: all departmental expenses in the month. Cost per transaction divides it by completed transactions.</li>
+      <li><b>Transactions per FTE</b>: monthly transactions ÷ full-time-equivalent staff in processing departments.</li>
+      <li>All data is synthetic, generated for a portfolio project about a fictional company.</li>
+    </ul>
+  </details>
+</div>
+
+<script src="helpers.js"></script>
+
+<script src="calcs.js"></script>
+
+<script src="draw.js"></script>
+
+<script src="tabs.js"></script>

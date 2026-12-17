@@ -1,0 +1,286 @@
+month_start,area,exception_type,exceptions
+2025-01-01,North,Fraud Hold,10
+2025-01-01,North,Insufficient Funds,9
+2025-01-01,North,Manual Review,8
+2025-01-01,North,System Timeout,12
+2025-01-01,North,Validation Error,6
+2025-01-01,Other regions,Duplicate Submission,4
+2025-01-01,Other regions,Fraud Hold,14
+2025-01-01,Other regions,Insufficient Funds,8
+2025-01-01,Other regions,Manual Review,12
+2025-01-01,Other regions,System Timeout,15
+2025-01-01,Other regions,Validation Error,6
+2025-02-01,North,Duplicate Submission,4
+2025-02-01,North,Fraud Hold,8
+2025-02-01,North,Insufficient Funds,9
+2025-02-01,North,Manual Review,4
+2025-02-01,North,System Timeout,10
+2025-02-01,North,Validation Error,5
+2025-02-01,Other regions,Duplicate Submission,3
+2025-02-01,Other regions,Fraud Hold,10
+2025-02-01,Other regions,Insufficient Funds,11
+2025-02-01,Other regions,Manual Review,15
+2025-02-01,Other regions,System Timeout,9
+2025-02-01,Other regions,Validation Error,14
+2025-03-01,North,Duplicate Submission,4
+2025-03-01,North,Fraud Hold,9
+2025-03-01,North,Insufficient Funds,4
+2025-03-01,North,Manual Review,6
+2025-03-01,North,System Timeout,11
+2025-03-01,North,Validation Error,4
+2025-03-01,Other regions,Duplicate Submission,3
+2025-03-01,Other regions,Fraud Hold,14
+2025-03-01,Other regions,Insufficient Funds,13
+2025-03-01,Other regions,Manual Review,11
+2025-03-01,Other regions,System Timeout,16
+2025-03-01,Other regions,Validation Error,11
+2025-04-01,North,Duplicate Submission,2
+2025-04-01,North,Fraud Hold,8
+2025-04-01,North,Insufficient Funds,10
+2025-04-01,North,Manual Review,3
+2025-04-01,North,System Timeout,8
+2025-04-01,North,Validation Error,5
+2025-04-01,Other regions,Duplicate Submission,1
+2025-04-01,Other regions,Fraud Hold,17
+2025-04-01,Other regions,Insufficient Funds,14
+2025-04-01,Other regions,Manual Review,11
+2025-04-01,Other regions,System Timeout,9
+2025-04-01,Other regions,Validation Error,8
+2025-05-01,North,Duplicate Submission,2
+2025-05-01,North,Fraud Hold,3
+2025-05-01,North,Insufficient Funds,6
+2025-05-01,North,Manual Review,5
+2025-05-01,North,System Timeout,9
+2025-05-01,North,Validation Error,4
+2025-05-01,Other regions,Duplicate Submission,3
+2025-05-01,Other regions,Fraud Hold,11
+2025-05-01,Other regions,Insufficient Funds,10
+2025-05-01,Other regions,Manual Review,9
+2025-05-01,Other regions,System Timeout,13
+2025-05-01,Other regions,Validation Error,10
+2025-06-01,North,Fraud Hold,11
+2025-06-01,North,Insufficient Funds,5
+2025-06-01,North,Manual Review,4
+2025-06-01,North,System Timeout,8
+2025-06-01,North,Validation Error,4
+2025-06-01,Other regions,Duplicate Submission,3
+2025-06-01,Other regions,Fraud Hold,7
+2025-06-01,Other regions,Insufficient Funds,6
+2025-06-01,Other regions,Manual Review,14
+2025-06-01,Other regions,System Timeout,20
+2025-06-01,Other regions,Validation Error,11
+2025-07-01,North,Duplicate Submission,4
+2025-07-01,North,Fraud Hold,9
+2025-07-01,North,Insufficient Funds,7
+2025-07-01,North,Manual Review,7
+2025-07-01,North,System Timeout,14
+2025-07-01,North,Validation Error,6
+2025-07-01,Other regions,Duplicate Submission,2
+2025-07-01,Other regions,Fraud Hold,11
+2025-07-01,Other regions,Insufficient Funds,15
+2025-07-01,Other regions,Manual Review,16
+2025-07-01,Other regions,System Timeout,16
+2025-07-01,Other regions,Validation Error,14
+2025-08-01,North,Duplicate Submission,2
+2025-08-01,North,Fraud Hold,7
+2025-08-01,North,Insufficient Funds,8
+2025-08-01,North,Manual Review,6
+2025-08-01,North,System Timeout,15
+2025-08-01,North,Validation Error,5
+2025-08-01,Other regions,Duplicate Submission,7
+2025-08-01,Other regions,Fraud Hold,11
+2025-08-01,Other regions,Insufficient Funds,14
+2025-08-01,Other regions,Manual Review,11
+2025-08-01,Other regions,System Timeout,16
+2025-08-01,Other regions,Validation Error,7
+2025-09-01,North,Duplicate Submission,1
+2025-09-01,North,Fraud Hold,8
+2025-09-01,North,Insufficient Funds,8
+2025-09-01,North,Manual Review,10
+2025-09-01,North,System Timeout,9
+2025-09-01,North,Validation Error,10
+2025-09-01,Other regions,Duplicate Submission,5
+2025-09-01,Other regions,Fraud Hold,18
+2025-09-01,Other regions,Insufficient Funds,12
+2025-09-01,Other regions,Manual Review,16
+2025-09-01,Other regions,System Timeout,17
+2025-09-01,Other regions,Validation Error,7
+2025-10-01,North,Duplicate Submission,4
+2025-10-01,North,Fraud Hold,8
+2025-10-01,North,Insufficient Funds,10
+2025-10-01,North,Manual Review,6
+2025-10-01,North,System Timeout,16
+2025-10-01,North,Validation Error,9
+2025-10-01,Other regions,Duplicate Submission,3
+2025-10-01,Other regions,Fraud Hold,9
+2025-10-01,Other regions,Insufficient Funds,19
+2025-10-01,Other regions,Manual Review,14
+2025-10-01,Other regions,System Timeout,21
+2025-10-01,Other regions,Validation Error,10
+2025-11-01,North,Duplicate Submission,2
+2025-11-01,North,Fraud Hold,10
+2025-11-01,North,Insufficient Funds,6
+2025-11-01,North,Manual Review,10
+2025-11-01,North,System Timeout,8
+2025-11-01,North,Validation Error,5
+2025-11-01,Other regions,Duplicate Submission,6
+2025-11-01,Other regions,Fraud Hold,12
+2025-11-01,Other regions,Insufficient Funds,13
+2025-11-01,Other regions,Manual Review,15
+2025-11-01,Other regions,System Timeout,18
+2025-11-01,Other regions,Validation Error,10
+2025-12-01,North,Duplicate Submission,2
+2025-12-01,North,Fraud Hold,5
+2025-12-01,North,Insufficient Funds,7
+2025-12-01,North,Manual Review,10
+2025-12-01,North,System Timeout,17
+2025-12-01,North,Validation Error,5
+2025-12-01,Other regions,Duplicate Submission,4
+2025-12-01,Other regions,Fraud Hold,11
+2025-12-01,Other regions,Insufficient Funds,11
+2025-12-01,Other regions,Manual Review,15
+2025-12-01,Other regions,System Timeout,12
+2025-12-01,Other regions,Validation Error,15
+2026-01-01,North,Duplicate Submission,2
+2026-01-01,North,Fraud Hold,11
+2026-01-01,North,Insufficient Funds,4
+2026-01-01,North,Manual Review,6
+2026-01-01,North,System Timeout,4
+2026-01-01,North,Validation Error,6
+2026-01-01,Other regions,Fraud Hold,16
+2026-01-01,Other regions,Insufficient Funds,17
+2026-01-01,Other regions,Manual Review,21
+2026-01-01,Other regions,System Timeout,16
+2026-01-01,Other regions,Validation Error,16
+2026-02-01,North,Duplicate Submission,2
+2026-02-01,North,Fraud Hold,3
+2026-02-01,North,Insufficient Funds,8
+2026-02-01,North,Manual Review,7
+2026-02-01,North,System Timeout,6
+2026-02-01,North,Validation Error,5
+2026-02-01,Other regions,Duplicate Submission,2
+2026-02-01,Other regions,Fraud Hold,18
+2026-02-01,Other regions,Insufficient Funds,11
+2026-02-01,Other regions,Manual Review,6
+2026-02-01,Other regions,System Timeout,16
+2026-02-01,Other regions,Validation Error,6
+2026-03-01,North,Duplicate Submission,2
+2026-03-01,North,Fraud Hold,5
+2026-03-01,North,Insufficient Funds,10
+2026-03-01,North,Manual Review,3
+2026-03-01,North,System Timeout,9
+2026-03-01,North,Validation Error,3
+2026-03-01,Other regions,Duplicate Submission,4
+2026-03-01,Other regions,Fraud Hold,22
+2026-03-01,Other regions,Insufficient Funds,11
+2026-03-01,Other regions,Manual Review,15
+2026-03-01,Other regions,System Timeout,20
+2026-03-01,Other regions,Validation Error,10
+2026-04-01,North,Duplicate Submission,1
+2026-04-01,North,Fraud Hold,12
+2026-04-01,North,Insufficient Funds,12
+2026-04-01,North,Manual Review,4
+2026-04-01,North,System Timeout,9
+2026-04-01,North,Validation Error,4
+2026-04-01,Other regions,Duplicate Submission,8
+2026-04-01,Other regions,Fraud Hold,16
+2026-04-01,Other regions,Insufficient Funds,17
+2026-04-01,Other regions,Manual Review,14
+2026-04-01,Other regions,System Timeout,23
+2026-04-01,Other regions,Validation Error,13
+2026-05-01,North,Duplicate Submission,2
+2026-05-01,North,Fraud Hold,11
+2026-05-01,North,Insufficient Funds,8
+2026-05-01,North,Manual Review,12
+2026-05-01,North,System Timeout,16
+2026-05-01,North,Validation Error,6
+2026-05-01,Other regions,Duplicate Submission,4
+2026-05-01,Other regions,Fraud Hold,20
+2026-05-01,Other regions,Insufficient Funds,16
+2026-05-01,Other regions,Manual Review,16
+2026-05-01,Other regions,System Timeout,20
+2026-05-01,Other regions,Validation Error,22
+2026-06-01,North,Duplicate Submission,2
+2026-06-01,North,Fraud Hold,6
+2026-06-01,North,Insufficient Funds,9
+2026-06-01,North,Manual Review,5
+2026-06-01,North,System Timeout,39
+2026-06-01,North,Validation Error,4
+2026-06-01,Other regions,Duplicate Submission,4
+2026-06-01,Other regions,Fraud Hold,16
+2026-06-01,Other regions,Insufficient Funds,20
+2026-06-01,Other regions,Manual Review,18
+2026-06-01,Other regions,System Timeout,20
+2026-06-01,Other regions,Validation Error,10
+2026-07-01,North,Duplicate Submission,2
+2026-07-01,North,Fraud Hold,2
+2026-07-01,North,Insufficient Funds,7
+2026-07-01,North,Manual Review,6
+2026-07-01,North,System Timeout,42
+2026-07-01,North,Validation Error,3
+2026-07-01,Other regions,Duplicate Submission,6
+2026-07-01,Other regions,Fraud Hold,12
+2026-07-01,Other regions,Insufficient Funds,17
+2026-07-01,Other regions,Manual Review,17
+2026-07-01,Other regions,System Timeout,25
+2026-07-01,Other regions,Validation Error,11
+2026-08-01,North,Duplicate Submission,5
+2026-08-01,North,Fraud Hold,7
+2026-08-01,North,Insufficient Funds,8
+2026-08-01,North,Manual Review,10
+2026-08-01,North,System Timeout,42
+2026-08-01,North,Validation Error,7
+2026-08-01,Other regions,Duplicate Submission,4
+2026-08-01,Other regions,Fraud Hold,16
+2026-08-01,Other regions,Insufficient Funds,13
+2026-08-01,Other regions,Manual Review,18
+2026-08-01,Other regions,System Timeout,23
+2026-08-01,Other regions,Validation Error,14
+2026-09-01,North,Duplicate Submission,3
+2026-09-01,North,Fraud Hold,12
+2026-09-01,North,Insufficient Funds,5
+2026-09-01,North,Manual Review,10
+2026-09-01,North,System Timeout,50
+2026-09-01,North,Validation Error,4
+2026-09-01,Other regions,Duplicate Submission,2
+2026-09-01,Other regions,Fraud Hold,12
+2026-09-01,Other regions,Insufficient Funds,15
+2026-09-01,Other regions,Manual Review,17
+2026-09-01,Other regions,System Timeout,25
+2026-09-01,Other regions,Validation Error,11
+2026-10-01,North,Duplicate Submission,2
+2026-10-01,North,Fraud Hold,6
+2026-10-01,North,Insufficient Funds,9
+2026-10-01,North,Manual Review,8
+2026-10-01,North,System Timeout,45
+2026-10-01,North,Validation Error,11
+2026-10-01,Other regions,Duplicate Submission,4
+2026-10-01,Other regions,Fraud Hold,16
+2026-10-01,Other regions,Insufficient Funds,16
+2026-10-01,Other regions,Manual Review,13
+2026-10-01,Other regions,System Timeout,21
+2026-10-01,Other regions,Validation Error,10
+2026-11-01,North,Duplicate Submission,4
+2026-11-01,North,Fraud Hold,9
+2026-11-01,North,Insufficient Funds,5
+2026-11-01,North,Manual Review,11
+2026-11-01,North,System Timeout,57
+2026-11-01,North,Validation Error,7
+2026-11-01,Other regions,Duplicate Submission,9
+2026-11-01,Other regions,Fraud Hold,19
+2026-11-01,Other regions,Insufficient Funds,16
+2026-11-01,Other regions,Manual Review,15
+2026-11-01,Other regions,System Timeout,26
+2026-11-01,Other regions,Validation Error,15
+2026-12-01,North,Duplicate Submission,3
+2026-12-01,North,Fraud Hold,1
+2026-12-01,North,Insufficient Funds,2
+2026-12-01,North,Manual Review,4
+2026-12-01,North,System Timeout,22
+2026-12-01,North,Validation Error,3
+2026-12-01,Other regions,Duplicate Submission,2
+2026-12-01,Other regions,Fraud Hold,6
+2026-12-01,Other regions,Insufficient Funds,6
+2026-12-01,Other regions,Manual Review,9
+2026-12-01,Other regions,System Timeout,12
+2026-12-01,Other regions,Validation Error,7

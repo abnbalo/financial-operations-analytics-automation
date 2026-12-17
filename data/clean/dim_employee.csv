@@ -1,0 +1,201 @@
+employee_id,full_name,dept_id,role,hire_date,fte
+E0001,Ethan Khan,D01,Team Leader,2015-09-02,1.0
+E0002,Mohammed Hughes,D01,Senior Analyst,2025-07-23,1.0
+E0003,Ella Kelly,D01,Analyst,2021-03-12,1.0
+E0004,Samuel Shah,D01,Analyst,2015-01-08,1.0
+E0005,Ethan Edwards,D01,Analyst,2024-07-26,1.0
+E0006,Priya Thomas,D01,Senior Analyst,2021-09-25,0.6
+E0007,Kwame Smith,D01,Analyst,2022-03-23,1.0
+E0008,Harry Jones,D01,Analyst,2017-09-03,0.6
+E0009,Samuel Khan,D01,Analyst,2021-10-04,1.0
+E0010,Nia Murray,D01,Senior Analyst,2017-05-12,1.0
+E0011,Ava Cooper,D01,Analyst,2016-10-02,1.0
+E0012,Chloe Wilson,D01,Analyst,2022-06-15,0.6
+E0013,Isla Harris,D01,Analyst,2017-07-15,1.0
+E0014,Chloe Thomas,D01,Senior Analyst,2017-12-14,1.0
+E0015,Mia Lewis,D01,Analyst,2018-08-15,1.0
+E0016,Ryan Taylor,D01,Analyst,2015-07-29,0.6
+E0017,Emily Thomas,D02,Team Leader,2022-12-05,1.0
+E0018,Ruby Wilson,D02,Senior Analyst,2022-03-20,1.0
+E0019,Ruby Evans,D02,Analyst,2015-08-11,1.0
+E0020,Sofia Davies,D02,Analyst,2021-04-27,1.0
+E0021,Ryan Taylor,D02,Analyst,2015-11-17,1.0
+E0022,Kwame Roberts,D02,Senior Analyst,2024-10-25,1.0
+E0023,Sofia Wilson,D02,Analyst,2023-08-17,1.0
+E0024,Arthur Smith,D02,Analyst,2023-04-16,1.0
+E0025,Kwame Brown,D02,Analyst,2017-08-12,1.0
+E0026,Adam Johnson,D02,Senior Analyst,2020-03-17,1.0
+E0027,Hannah Taylor,D02,Analyst,2021-11-26,0.6
+E0028,Adam Khan,D02,Analyst,2014-07-03,0.6
+E0029,Leo Kelly,D02,Analyst,2018-03-06,1.0
+E0030,Emily Brown,D02,Senior Analyst,2017-05-11,0.8
+E0031,Isla Wilson,D02,Analyst,2015-06-05,1.0
+E0032,Kwame Thomas,D02,Analyst,2025-05-16,0.8
+E0033,Daniel Reid,D03,Team Leader,2018-07-10,1.0
+E0034,Harry Jones,D03,Senior Analyst,2021-03-20,1.0
+E0035,Samuel Wright,D03,Analyst,2017-02-17,1.0
+E0036,Ben Brown,D03,Analyst,2020-01-05,0.8
+E0037,Ben Brown,D03,Analyst,2020-03-02,0.6
+E0038,Yusuf Kelly,D03,Senior Analyst,2022-10-02,1.0
+E0039,Ella Lewis,D03,Analyst,2023-09-13,1.0
+E0040,Jack Edwards,D03,Analyst,2018-12-06,0.8
+E0041,Ben Smith,D03,Analyst,2021-10-24,0.6
+E0042,Ben Reid,D03,Senior Analyst,2021-12-07,1.0
+E0043,Hannah Reid,D03,Analyst,2014-01-31,1.0
+E0044,Ryan Taylor,D03,Analyst,2014-12-10,1.0
+E0045,Daniel Reid,D03,Analyst,2017-06-26,0.6
+E0046,Chloe Kelly,D03,Senior Analyst,2020-10-30,1.0
+E0047,Leo Harris,D03,Analyst,2021-11-03,0.8
+E0048,Tom Hall,D03,Analyst,2021-11-01,1.0
+E0049,Isla Jones,D04,Team Leader,2017-08-30,0.8
+E0050,Ben Jones,D04,Senior Analyst,2019-09-01,1.0
+E0051,Grace Williams,D04,Analyst,2024-04-29,1.0
+E0052,Mia Reid,D04,Analyst,2025-01-03,1.0
+E0053,Hannah Roberts,D04,Analyst,2015-05-26,0.6
+E0054,Sofia Murray,D04,Senior Analyst,2014-08-09,0.6
+E0055,Chloe Ahmed,D04,Analyst,2025-04-23,0.8
+E0056,Sofia Okafor,D04,Analyst,2017-08-06,1.0
+E0057,Ethan Khan,D04,Analyst,2022-03-06,1.0
+E0058,Ella Morgan,D04,Senior Analyst,2014-08-07,1.0
+E0059,Kwame Williams,D04,Analyst,2025-10-10,0.6
+E0060,Mohammed Murray,D04,Analyst,2020-11-22,1.0
+E0061,Jack Williams,D04,Analyst,2014-08-27,1.0
+E0062,Isla Smith,D04,Senior Analyst,2023-04-25,0.6
+E0063,Leo Johnson,D04,Analyst,2018-02-01,1.0
+E0064,Jack Clarke,D04,Analyst,2015-09-05,0.6
+E0065,Leo Lewis,D05,Team Leader,2021-07-16,1.0
+E0066,Ben Okafor,D05,Senior Analyst,2025-09-10,0.6
+E0067,Ethan Patel,D05,Analyst,2022-08-22,1.0
+E0068,Daniel Murray,D05,Analyst,2017-05-03,1.0
+E0069,Ben Kelly,D05,Analyst,2015-07-23,1.0
+E0070,Adam Lewis,D05,Senior Analyst,2016-09-25,1.0
+E0071,Aisha Roberts,D05,Analyst,2023-07-02,0.8
+E0072,Oliver Smith,D05,Analyst,2022-07-01,1.0
+E0073,Noah Harris,D05,Analyst,2024-02-09,1.0
+E0074,Ethan Evans,D05,Senior Analyst,2022-01-15,1.0
+E0075,Mia Taylor,D05,Analyst,2024-08-02,1.0
+E0076,Yusuf Williams,D05,Analyst,2025-02-13,0.6
+E0077,Yusuf Evans,D05,Analyst,2014-11-21,1.0
+E0078,Ella Cooper,D05,Senior Analyst,2024-10-24,1.0
+E0079,Chloe Murray,D05,Analyst,2021-06-07,0.6
+E0080,Ava Thomas,D05,Analyst,2021-03-31,1.0
+E0081,Sofia Brown,D05,Analyst,2014-11-30,0.8
+E0082,Isla Williams,D06,Team Leader,2022-04-10,1.0
+E0083,Kwame Cooper,D06,Senior Analyst,2018-09-10,0.8
+E0084,Ella Evans,D06,Analyst,2021-08-01,1.0
+E0085,Chloe Smith,D06,Analyst,2015-08-15,1.0
+E0086,Ethan Johnson,D06,Analyst,2015-10-04,0.8
+E0087,Harry Evans,D06,Senior Analyst,2018-10-12,1.0
+E0088,Ryan Brown,D06,Analyst,2014-06-16,1.0
+E0089,Samuel Williams,D06,Analyst,2017-11-22,1.0
+E0090,Emily Brown,D06,Analyst,2025-03-16,1.0
+E0091,Ava Cooper,D06,Senior Analyst,2016-07-14,1.0
+E0092,Chloe Kelly,D06,Analyst,2018-07-18,1.0
+E0093,Emily Wright,D06,Analyst,2022-03-08,1.0
+E0094,Mohammed Cooper,D06,Analyst,2023-08-08,1.0
+E0095,Nia Davies,D06,Senior Analyst,2021-05-30,0.6
+E0096,Oliver Ahmed,D07,Team Leader,2014-08-09,0.6
+E0097,Chloe Johnson,D07,Senior Analyst,2020-06-29,1.0
+E0098,Emily Brown,D07,Analyst,2018-03-28,0.8
+E0099,Chloe Evans,D07,Analyst,2021-10-28,1.0
+E0100,Lily Edwards,D07,Analyst,2017-11-02,1.0
+E0101,Tom Thomas,D07,Senior Analyst,2022-12-31,1.0
+E0102,Aisha Harris,D07,Analyst,2022-08-09,1.0
+E0103,Mia Cooper,D07,Analyst,2014-05-01,1.0
+E0104,Zara Murray,D07,Analyst,2020-11-02,1.0
+E0105,Lily Kelly,D07,Senior Analyst,2023-09-07,0.6
+E0106,Freya Walker,D07,Analyst,2014-10-07,0.8
+E0107,Ava Taylor,D07,Analyst,2018-10-17,0.8
+E0108,Tom Taylor,D07,Analyst,2023-04-11,1.0
+E0109,Leo Okafor,D07,Senior Analyst,2018-07-30,0.8
+E0110,Adam Cooper,D08,Team Leader,2025-01-31,1.0
+E0111,Jack Green,D08,Senior Analyst,2016-10-13,0.6
+E0112,Daniel Harris,D08,Analyst,2019-08-04,0.6
+E0113,Isla Okafor,D08,Analyst,2015-10-31,1.0
+E0114,George Jones,D08,Analyst,2020-01-01,0.6
+E0115,Oliver Walker,D08,Senior Analyst,2017-08-16,1.0
+E0116,Ethan Harris,D08,Analyst,2014-04-14,1.0
+E0117,Ben Murray,D08,Analyst,2020-11-08,0.8
+E0118,Ethan Ahmed,D08,Analyst,2020-12-29,1.0
+E0119,Zara Patel,D08,Senior Analyst,2021-03-15,0.8
+E0120,Emily Walker,D08,Analyst,2021-03-03,1.0
+E0121,Priya Khan,D08,Analyst,2023-03-26,1.0
+E0122,Oliver Okafor,D08,Analyst,2019-07-22,1.0
+E0123,Priya Johnson,D08,Senior Analyst,2014-05-17,1.0
+E0124,Aisha Brown,D09,Team Leader,2022-05-18,0.6
+E0125,Aisha Kelly,D09,Senior Analyst,2024-10-07,1.0
+E0126,Ethan Edwards,D09,Analyst,2015-07-19,0.6
+E0127,Ava Thomas,D09,Analyst,2025-04-24,0.6
+E0128,Mia Davies,D09,Analyst,2019-07-30,1.0
+E0129,Grace Green,D09,Senior Analyst,2015-04-23,1.0
+E0130,Harry Wilson,D09,Analyst,2021-12-21,1.0
+E0131,Jack Thomas,D09,Analyst,2024-10-20,1.0
+E0132,Ava Walker,D09,Analyst,2019-02-12,1.0
+E0133,Leo Walker,D09,Senior Analyst,2019-06-17,0.6
+E0134,Ella Wright,D09,Analyst,2024-04-20,1.0
+E0135,Kwame Green,D09,Analyst,2022-08-16,1.0
+E0136,Hannah Clarke,D09,Analyst,2022-07-09,1.0
+E0137,Ava Taylor,D09,Senior Analyst,2018-02-15,1.0
+E0138,Mohammed Harris,D10,Team Leader,2014-09-05,1.0
+E0139,Arthur Shah,D10,Senior Analyst,2017-09-19,1.0
+E0140,Ava Edwards,D10,Analyst,2016-02-07,0.8
+E0141,Grace Okafor,D10,Analyst,2014-03-11,0.8
+E0142,Isla Cooper,D10,Analyst,2016-06-19,1.0
+E0143,Grace Cooper,D10,Senior Analyst,2015-01-14,0.6
+E0144,Mohammed Morgan,D10,Analyst,2023-09-09,0.8
+E0145,Grace Hall,D10,Analyst,2021-06-24,0.8
+E0146,Emily Harris,D10,Analyst,2014-07-08,1.0
+E0147,Ruby Kelly,D10,Senior Analyst,2022-04-10,0.6
+E0148,Sofia Murray,D10,Analyst,2021-10-01,1.0
+E0149,Lily Walker,D10,Analyst,2021-04-14,1.0
+E0150,Adam Cooper,D10,Analyst,2014-07-20,1.0
+E0151,Yusuf Cooper,D10,Senior Analyst,2023-05-12,1.0
+E0152,Lily Jones,D11,Team Leader,2022-03-01,0.8
+E0153,Jack Harris,D11,Senior Analyst,2018-03-07,0.8
+E0154,Ava Hughes,D11,Analyst,2015-04-14,1.0
+E0155,Chloe Ahmed,D11,Analyst,2014-01-31,1.0
+E0156,Emily Taylor,D11,Analyst,2016-01-02,1.0
+E0157,Aisha Brown,D11,Senior Analyst,2023-04-12,1.0
+E0158,Grace Evans,D11,Analyst,2018-08-04,1.0
+E0159,Ruby Evans,D11,Analyst,2025-12-23,1.0
+E0160,Jack Smith,D11,Analyst,2021-04-09,1.0
+E0161,Arthur Walker,D11,Senior Analyst,2015-05-10,1.0
+E0162,Ben Brown,D12,Team Leader,2017-09-16,1.0
+E0163,Harry Brown,D12,Senior Analyst,2022-08-06,1.0
+E0164,Zara Davies,D12,Analyst,2017-01-20,1.0
+E0165,Aisha Murray,D12,Analyst,2024-02-13,1.0
+E0166,Ethan Lewis,D12,Analyst,2014-10-30,1.0
+E0167,Harry Hughes,D12,Senior Analyst,2024-05-04,1.0
+E0168,Arthur Lewis,D12,Analyst,2019-01-16,1.0
+E0169,Freya Ahmed,D12,Analyst,2021-03-16,1.0
+E0170,Priya Okafor,D12,Analyst,2014-09-03,1.0
+E0171,Nia Patel,D13,Team Leader,2017-02-06,1.0
+E0172,Hannah Williams,D13,Senior Analyst,2021-12-23,1.0
+E0173,Ben Hughes,D13,Analyst,2025-12-08,1.0
+E0174,Arthur Wilson,D13,Analyst,2014-06-16,1.0
+E0175,Adam Reid,D13,Analyst,2021-05-19,0.6
+E0176,Aisha Ahmed,D13,Senior Analyst,2018-11-08,1.0
+E0177,Harry Edwards,D13,Analyst,2018-10-15,1.0
+E0178,Chloe Hughes,D13,Analyst,2025-09-02,0.8
+E0179,Ryan Green,D14,Team Leader,2021-02-21,1.0
+E0180,Ryan Roberts,D14,Senior Analyst,2022-03-08,1.0
+E0181,Grace Okafor,D14,Analyst,2025-04-12,0.6
+E0182,Lily Kelly,D14,Analyst,2021-12-23,0.6
+E0183,Yusuf Jones,D15,Team Leader,2023-10-03,1.0
+E0184,Ben Morgan,D15,Senior Analyst,2017-09-21,0.8
+E0185,Mia Williams,D15,Analyst,2014-07-04,1.0
+E0186,Samuel Khan,D16,Team Leader,2017-10-12,0.6
+E0187,Sofia Walker,D16,Senior Analyst,2015-12-14,1.0
+E0188,Mia Cooper,D16,Analyst,2020-09-26,1.0
+E0189,Jack Reid,D16,Analyst,2016-05-19,1.0
+E0190,Emily Patel,D16,Analyst,2016-03-10,1.0
+E0191,Ben Johnson,D16,Senior Analyst,2022-10-05,1.0
+E0192,Ella Jones,D17,Team Leader,2023-11-10,1.0
+E0193,Lily Lewis,D17,Senior Analyst,2014-04-25,0.8
+E0194,Ella Taylor,D18,Team Leader,2021-02-11,1.0
+E0195,Mohammed Harris,D18,Senior Analyst,2020-07-07,0.8
+E0196,Chloe Clarke,D19,Team Leader,2025-05-06,1.0
+E0197,Ryan Morgan,D19,Senior Analyst,2023-06-09,1.0
+E0198,Adam Jones,D19,Analyst,2018-02-19,0.8
+E0199,Kwame Hall,D20,Team Leader,2021-07-16,1.0
+E0200,Oliver Roberts,D20,Senior Analyst,2016-09-30,1.0

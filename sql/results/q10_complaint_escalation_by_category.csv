@@ -1,0 +1,7 @@
+category,requests,escalation_rate,sla_breach_rate,median_resolution_hours,csat_rate
+Fraud Report,921,0.316,0.17,2.2,0.726
+Complaint,2258,0.256,0.17,18.9,0.698
+Payment Issue,2785,0.053,0.088,22.7,0.851
+Loan Enquiry,1523,0.053,0.064,21.9,0.873
+Account Query,4480,0.052,0.075,22.4,0.874
+Card Issue,3033,0.047,0.069,21.6,0.882

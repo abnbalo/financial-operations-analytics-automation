@@ -1,0 +1,22 @@
+rule_id,rule_name,action,records
+CUS-01,Exact duplicate customer row,removed,120
+CUS-03,Inconsistent region/segment spelling,corrected,622
+EXC-01,Exact duplicate row,removed,25
+EXC-02,Orphan exception (no matching transaction),rejected,29
+EXP-01,Exact duplicate row,removed,40
+EXP-02,Department code format,corrected,183
+EXP-03,Missing department (cannot allocate cost),rejected,25
+EXP-04,Missing amount,rejected,15
+SR-01,Exact duplicate row,removed,90
+SR-02,Inconsistent category spelling,corrected,311
+SR-03,Missing customer_id,flagged,40
+SR-04,Resolved before opened (excluded from SLA),flagged,28
+TXN-01,Exact duplicate row,removed,816
+TXN-02,Duplicate transaction_id (kept latest),removed,14
+TXN-03,Missing customer_id,flagged,499
+TXN-04,Negative amount on non-refund,rejected,139
+TXN-05,Invalid transaction date,rejected,45
+TXN-06,Future-dated transaction,rejected,35
+TXN-07,Missing/invalid department (imputed from employee),corrected,399
+TXN-08,Missing amount,rejected,60
+TXN-09,Inconsistent status/channel category,corrected,10611

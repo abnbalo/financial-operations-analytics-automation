@@ -1,0 +1,10 @@
+raw_lowercase,standard
+completed,Completed
+complete,Completed
+success,Completed
+failed,Failed
+fail,Failed
+declined,Failed
+pending,Pending
+in progress,Pending
+reversed,Reversed

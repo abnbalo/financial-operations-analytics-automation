@@ -1,0 +1,6 @@
+region,transactions,share_of_volume,value_processed_gbp,avg_processing_minutes
+North,24143,0.243,13985649.0,6.34
+South,21825,0.219,11882992.0,4.96
+West,20579,0.207,11671161.0,4.9
+East,17565,0.176,9803671.0,4.92
+Central,15429,0.155,8873065.0,4.99

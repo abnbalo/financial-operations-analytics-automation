@@ -1,0 +1,6 @@
+region,failure_rate,rest_of_company,relative_risk
+North,0.0426,0.0176,2.42
+Central,0.0182,0.0246,0.74
+South,0.0181,0.0252,0.72
+East,0.018,0.0248,0.72
+West,0.0161,0.0256,0.63

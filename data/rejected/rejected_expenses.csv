@@ -1,0 +1,41 @@
+expense_id,dept_id,expense_date,category,amount_gbp,supplier_type,approved_by,rejected_rule
+X00386,,2025-02-23 00:00:00,Travel,549.62,Contracted,Finance BP,EXP-03
+X00852,,2025-05-01 00:00:00,Technology,1142.72,Contracted,Dept Head,EXP-03
+X00890,,2025-05-06 00:00:00,Training,237.11,Contracted,Finance BP,EXP-03
+X01137,,2025-06-09 00:00:00,Third-Party Services,3465.6,Contracted,Dept Head,EXP-03
+X01216,,2025-06-19 00:00:00,Travel,300.8,Contracted,Finance BP,EXP-03
+X01258,,2025-06-24 00:00:00,Premises,4978.38,Ad hoc,Dept Head,EXP-03
+X01294,,2025-06-30 00:00:00,Travel,104.19,Contracted,Dept Head,EXP-03
+X01325,,2025-07-04 00:00:00,Premises,450.35,Contracted,COO Office,EXP-03
+X01336,,2025-07-06 00:00:00,Premises,4856.66,Ad hoc,Finance BP,EXP-03
+X01613,,2025-08-13 00:00:00,Third-Party Services,440.54,Ad hoc,Dept Head,EXP-03
+X01670,,2025-08-21 00:00:00,Travel,492.83,Ad hoc,Finance BP,EXP-03
+X01689,,2025-08-23 00:00:00,Premises,1053.54,Ad hoc,Finance BP,EXP-03
+X02113,,2025-10-24 00:00:00,Training,159.32,Ad hoc,Dept Head,EXP-03
+X02225,,2025-11-11 00:00:00,Training,166.39,Contracted,Dept Head,EXP-03
+X02271,,2025-11-15 00:00:00,Staff Costs,4932.92,Internal,Dept Head,EXP-03
+X02378,,2025-11-30 00:00:00,Premises,679.36,Ad hoc,Finance BP,EXP-03
+X02473,,2025-12-13 00:00:00,Third-Party Services,1018.74,Contracted,Finance BP,EXP-03
+X02823,,2026-01-30 00:00:00,Technology,423.84,Contracted,Finance BP,EXP-03
+X02966,,2026-02-19 00:00:00,Travel,628.79,Contracted,Dept Head,EXP-03
+X03235,,2026-03-25 00:00:00,Training,156.99,Contracted,Dept Head,EXP-03
+X03449,,2026-04-26 00:00:00,Training,119.69,Contracted,Dept Head,EXP-03
+X03822,,2026-06-17 00:00:00,Travel,548.69,Contracted,Dept Head,EXP-03
+X04163,,2026-08-01 00:00:00,Training,186.33,Contracted,Finance BP,EXP-03
+X04446,,2026-09-13 00:00:00,Staff Costs,33398.11,Internal,COO Office,EXP-03
+X04802,,2026-11-02 00:00:00,Travel,552.91,Contracted,Finance BP,EXP-03
+X00061,D20,2025-01-09 00:00:00,Training,,Contracted,Dept Head,EXP-04
+X00537,D07,2025-03-14 00:00:00,Premises,,Ad hoc,Finance BP,EXP-04
+X00977,D06,2025-05-17 00:00:00,Premises,,Ad hoc,Dept Head,EXP-04
+X01722,D01,2025-08-27 00:00:00,Technology,,Ad hoc,Finance BP,EXP-04
+X02239,D19,2025-11-12 00:00:00,Training,,Ad hoc,Finance BP,EXP-04
+X02387,D11,2025-12-01 00:00:00,Third-Party Services,,Contracted,Dept Head,EXP-04
+X02438,D05,2025-12-09 00:00:00,Premises,,Contracted,COO Office,EXP-04
+X02681,D11,2026-01-09 00:00:00,Technology,,Contracted,Dept Head,EXP-04
+X02695,D15,2026-01-11 00:00:00,Premises,,Contracted,Dept Head,EXP-04
+X02836,D18,2026-02-01 00:00:00,Travel,,Ad hoc,Finance BP,EXP-04
+X03344,D04,2026-04-14 00:00:00,Staff Costs,,Internal,Dept Head,EXP-04
+X03358,D18,2026-04-15 00:00:00,Training,,Ad hoc,Dept Head,EXP-04
+X04168,D03,2026-08-03 00:00:00,Technology,,Ad hoc,Dept Head,EXP-04
+X04186,D02,2026-08-05 00:00:00,Travel,,Contracted,Finance BP,EXP-04
+X04520,D18,2026-09-22 00:00:00,Technology,,Contracted,Dept Head,EXP-04

@@ -1,0 +1,13 @@
+area,period,exception_type,exceptions,share_within_period
+North,1: Jan 2025-May 2026,System Timeout,181,0.263
+North,1: Jan 2025-May 2026,Fraud Hold,138,0.2
+North,1: Jan 2025-May 2026,Insufficient Funds,131,0.19
+North,2: Jun-Dec 2026,System Timeout,297,0.595
+North,2: Jun-Dec 2026,Manual Review,54,0.108
+North,2: Jun-Dec 2026,Insufficient Funds,45,0.09
+Other regions,1: Jan 2025-May 2026,System Timeout,277,0.228
+Other regions,1: Jan 2025-May 2026,Fraud Hold,237,0.195
+Other regions,1: Jan 2025-May 2026,Manual Review,231,0.19
+Other regions,2: Jun-Dec 2026,System Timeout,152,0.268
+Other regions,2: Jun-Dec 2026,Manual Review,107,0.188
+Other regions,2: Jun-Dec 2026,Insufficient Funds,103,0.181

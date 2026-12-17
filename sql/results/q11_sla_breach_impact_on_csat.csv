@@ -1,0 +1,5 @@
+outcome,escalated,responses,avg_csat,csat_rate
+Resolved within SLA,False,6837,4.43,0.912
+Resolved within SLA,True,587,3.81,0.659
+SLA breached,False,572,3.27,0.388
+SLA breached,True,222,2.6,0.095

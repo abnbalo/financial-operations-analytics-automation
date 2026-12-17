@@ -1,0 +1,9 @@
+txn_type,finalised,failed,failure_rate
+International Payment,4863,218,0.0448
+Card Purchase,29783,697,0.0234
+Direct Debit,15719,361,0.023
+Transfer,13061,292,0.0224
+Faster Payment,24093,540,0.0224
+Refund,5034,104,0.0207
+Loan Repayment,7127,143,0.0201
+** ALL TYPES **,99680,2355,0.0236

@@ -1,0 +1,193 @@
+dept_id,dept_name,function,region,month_start,transactions,failed,pending,failure_rate,avg_processing_minutes,processing_sla_rate,cost_gbp,cost_per_txn_gbp,txns_per_fte
+D01,Payments Operations - North,Payments Operations,North,2025-01-01,629,25,0,0.0397,5.57,0.9746,73316.55,116.56,43.7
+D01,Payments Operations - North,Payments Operations,North,2025-02-01,578,25,0,0.0433,5.62,0.9602,71472.60,123.66,40.1
+D01,Payments Operations - North,Payments Operations,North,2025-03-01,607,21,0,0.0346,5.73,0.9522,65353.04,107.67,42.2
+D01,Payments Operations - North,Payments Operations,North,2025-04-01,651,29,0,0.0445,5.74,0.9585,70479.87,108.26,45.2
+D01,Payments Operations - North,Payments Operations,North,2025-05-01,677,20,0,0.0295,5.57,0.969,70355.36,103.92,47.0
+D01,Payments Operations - North,Payments Operations,North,2025-06-01,636,20,0,0.0314,5.7,0.9528,75536.26,118.77,44.2
+D01,Payments Operations - North,Payments Operations,North,2025-07-01,695,30,0,0.0432,5.91,0.9468,58019.87,83.48,48.3
+D01,Payments Operations - North,Payments Operations,North,2025-08-01,721,33,0,0.0458,5.69,0.9556,70020.60,97.12,50.1
+D01,Payments Operations - North,Payments Operations,North,2025-09-01,711,34,0,0.0478,5.71,0.955,78815.47,110.85,49.4
+D01,Payments Operations - North,Payments Operations,North,2025-10-01,756,40,0,0.0529,5.52,0.959,74441.51,98.47,52.5
+D01,Payments Operations - North,Payments Operations,North,2025-11-01,704,24,0,0.0341,6.08,0.9375,83730.85,118.94,48.9
+D01,Payments Operations - North,Payments Operations,North,2025-12-01,775,32,0,0.0413,5.78,0.9535,88528.01,114.23,53.8
+D01,Payments Operations - North,Payments Operations,North,2026-01-01,775,21,0,0.0271,5.45,0.9639,79111.13,102.08,53.8
+D01,Payments Operations - North,Payments Operations,North,2026-02-01,709,24,0,0.0339,5.92,0.9478,83593.61,117.9,49.2
+D01,Payments Operations - North,Payments Operations,North,2026-03-01,861,29,0,0.0337,5.48,0.9686,74447.08,86.47,59.8
+D01,Payments Operations - North,Payments Operations,North,2026-04-01,811,28,0,0.0345,5.51,0.963,80742.69,99.56,56.3
+D01,Payments Operations - North,Payments Operations,North,2026-05-01,799,29,0,0.0363,6.05,0.9437,79363.18,99.33,55.5
+D01,Payments Operations - North,Payments Operations,North,2026-06-01,840,52,0,0.0619,5.99,0.956,75999.54,90.48,58.3
+D01,Payments Operations - North,Payments Operations,North,2026-07-01,834,42,0,0.0504,6.51,0.9388,80005.57,95.93,57.9
+D01,Payments Operations - North,Payments Operations,North,2026-08-01,840,49,0,0.0583,7.08,0.9369,82547.58,98.27,58.3
+D01,Payments Operations - North,Payments Operations,North,2026-09-01,920,53,0,0.0576,7.59,0.9109,83945.19,91.24,63.9
+D01,Payments Operations - North,Payments Operations,North,2026-10-01,857,56,0,0.0653,8.01,0.9137,79795.87,93.11,59.5
+D01,Payments Operations - North,Payments Operations,North,2026-11-01,918,45,0,0.049,9.03,0.8769,78287.76,85.28,63.8
+D01,Payments Operations - North,Payments Operations,North,2026-12-01,397,21,5,0.0536,8.6,0.8954,,,27.6
+D02,Payments Operations - South,Payments Operations,South,2025-01-01,546,12,0,0.022,5.19,0.9725,61277.14,112.23,36.9
+D02,Payments Operations - South,Payments Operations,South,2025-02-01,520,8,0,0.0154,4.95,0.9788,74524.88,143.32,35.1
+D02,Payments Operations - South,Payments Operations,South,2025-03-01,542,8,0,0.0148,5.22,0.9742,66347.48,122.41,36.6
+D02,Payments Operations - South,Payments Operations,South,2025-04-01,608,12,0,0.0197,5.08,0.9605,68809.72,113.17,41.1
+D02,Payments Operations - South,Payments Operations,South,2025-05-01,624,11,0,0.0176,4.74,0.984,63545.88,101.84,42.2
+D02,Payments Operations - South,Payments Operations,South,2025-06-01,632,13,0,0.0206,5.13,0.962,70202.69,111.08,42.7
+D02,Payments Operations - South,Payments Operations,South,2025-07-01,611,11,0,0.018,5.02,0.9738,63510.55,103.95,41.3
+D02,Payments Operations - South,Payments Operations,South,2025-08-01,640,15,0,0.0234,4.9,0.9734,61324.21,95.82,43.2
+D02,Payments Operations - South,Payments Operations,South,2025-09-01,614,8,0,0.013,4.67,0.9805,72344.87,117.83,41.5
+D02,Payments Operations - South,Payments Operations,South,2025-10-01,676,11,0,0.0163,4.74,0.9719,69631.05,103.0,45.7
+D02,Payments Operations - South,Payments Operations,South,2025-11-01,611,6,0,0.0098,4.83,0.9705,83579.80,136.79,41.3
+D02,Payments Operations - South,Payments Operations,South,2025-12-01,716,13,0,0.0182,4.98,0.9763,69109.87,96.52,48.4
+D02,Payments Operations - South,Payments Operations,South,2026-01-01,740,12,0,0.0162,4.98,0.9662,75660.66,102.24,50.0
+D02,Payments Operations - South,Payments Operations,South,2026-02-01,639,9,0,0.0141,4.7,0.9765,73198.11,114.55,43.2
+D02,Payments Operations - South,Payments Operations,South,2026-03-01,707,16,0,0.0226,4.72,0.9717,82703.41,116.98,47.8
+D02,Payments Operations - South,Payments Operations,South,2026-04-01,765,14,0,0.0183,5.01,0.9739,62617.10,81.85,51.7
+D02,Payments Operations - South,Payments Operations,South,2026-05-01,714,21,0,0.0294,5.13,0.9664,65611.06,91.89,48.2
+D02,Payments Operations - South,Payments Operations,South,2026-06-01,766,9,0,0.0117,4.83,0.97,77883.74,101.68,51.8
+D02,Payments Operations - South,Payments Operations,South,2026-07-01,829,14,0,0.0169,4.59,0.9783,71511.08,86.26,56.0
+D02,Payments Operations - South,Payments Operations,South,2026-08-01,772,12,0,0.0155,5.1,0.9702,73225.35,94.85,52.2
+D02,Payments Operations - South,Payments Operations,South,2026-09-01,810,16,0,0.0198,4.91,0.9753,79291.79,97.89,54.7
+D02,Payments Operations - South,Payments Operations,South,2026-10-01,850,14,0,0.0165,4.72,0.98,67329.40,79.21,57.4
+D02,Payments Operations - South,Payments Operations,South,2026-11-01,741,19,0,0.0256,4.82,0.9703,76939.77,103.83,50.1
+D02,Payments Operations - South,Payments Operations,South,2026-12-01,354,9,5,0.0258,5.06,0.9685,,,23.9
+D03,Payments Operations - East,Payments Operations,East,2025-01-01,490,9,0,0.0184,4.69,0.9755,70105.64,143.07,34.5
+D03,Payments Operations - East,Payments Operations,East,2025-02-01,409,8,0,0.0196,5.27,0.9633,63715.47,155.78,28.8
+D03,Payments Operations - East,Payments Operations,East,2025-03-01,448,15,0,0.0335,4.98,0.9754,66253.18,147.89,31.5
+D03,Payments Operations - East,Payments Operations,East,2025-04-01,477,6,0,0.0126,4.55,0.9769,65979.43,138.32,33.6
+D03,Payments Operations - East,Payments Operations,East,2025-05-01,467,5,0,0.0107,4.71,0.9786,67808.14,145.2,32.9
+D03,Payments Operations - East,Payments Operations,East,2025-06-01,472,4,0,0.0085,4.65,0.9852,65169.43,138.07,33.2
+D03,Payments Operations - East,Payments Operations,East,2025-07-01,500,4,0,0.008,4.88,0.972,57392.25,114.78,35.2
+D03,Payments Operations - East,Payments Operations,East,2025-08-01,479,8,0,0.0167,5.02,0.9603,83418.24,174.15,33.7
+D03,Payments Operations - East,Payments Operations,East,2025-09-01,519,6,0,0.0116,4.75,0.975,64222.51,123.74,36.5
+D03,Payments Operations - East,Payments Operations,East,2025-10-01,565,10,0,0.0177,4.79,0.9735,79751.73,141.15,39.8
+D03,Payments Operations - East,Payments Operations,East,2025-11-01,508,14,0,0.0276,4.84,0.9685,71036.69,139.84,35.8
+D03,Payments Operations - East,Payments Operations,East,2025-12-01,602,7,0,0.0116,4.74,0.9784,73729.36,122.47,42.4
+D03,Payments Operations - East,Payments Operations,East,2026-01-01,544,9,0,0.0165,4.58,0.9779,74651.19,137.23,38.3
+D03,Payments Operations - East,Payments Operations,East,2026-02-01,496,3,0,0.006,4.91,0.9758,63604.98,128.24,34.9
+D03,Payments Operations - East,Payments Operations,East,2026-03-01,634,14,0,0.0221,4.97,0.9685,77356.41,122.01,44.6
+D03,Payments Operations - East,Payments Operations,East,2026-04-01,554,11,0,0.0199,4.89,0.9711,72100.63,130.15,39.0
+D03,Payments Operations - East,Payments Operations,East,2026-05-01,604,13,0,0.0215,4.72,0.9685,66095.64,109.43,42.5
+D03,Payments Operations - East,Payments Operations,East,2026-06-01,582,9,0,0.0155,4.9,0.9725,81241.41,139.59,41.0
+D03,Payments Operations - East,Payments Operations,East,2026-07-01,637,11,0,0.0173,4.71,0.9765,78263.73,122.86,44.9
+D03,Payments Operations - East,Payments Operations,East,2026-08-01,599,15,0,0.025,5.12,0.9599,63042.57,105.25,42.2
+D03,Payments Operations - East,Payments Operations,East,2026-09-01,659,10,0,0.0152,4.91,0.9697,76985.63,116.82,46.4
+D03,Payments Operations - East,Payments Operations,East,2026-10-01,701,13,0,0.0185,4.97,0.9729,70759.39,100.94,49.4
+D03,Payments Operations - East,Payments Operations,East,2026-11-01,676,14,0,0.0207,4.68,0.9778,79425.68,117.49,47.6
+D03,Payments Operations - East,Payments Operations,East,2026-12-01,284,4,6,0.0144,4.66,0.9676,,,20.0
+D04,Payments Operations - West,Payments Operations,West,2025-01-01,562,6,0,0.0107,4.75,0.9715,69420.13,123.52,41.3
+D04,Payments Operations - West,Payments Operations,West,2025-02-01,472,4,0,0.0085,4.83,0.9703,68857.94,145.89,34.7
+D04,Payments Operations - West,Payments Operations,West,2025-03-01,515,16,0,0.0311,5.03,0.9709,64751.99,125.73,37.9
+D04,Payments Operations - West,Payments Operations,West,2025-04-01,528,10,0,0.0189,4.75,0.9773,68408.64,129.56,38.8
+D04,Payments Operations - West,Payments Operations,West,2025-05-01,543,3,0,0.0055,4.86,0.9632,62467.96,115.04,39.9
+D04,Payments Operations - West,Payments Operations,West,2025-06-01,606,10,0,0.0165,4.76,0.9785,65434.06,107.98,44.6
+D04,Payments Operations - West,Payments Operations,West,2025-07-01,596,17,0,0.0285,4.85,0.9765,60790.40,102.0,43.8
+D04,Payments Operations - West,Payments Operations,West,2025-08-01,594,9,0,0.0152,4.61,0.9815,70003.15,117.85,43.7
+D04,Payments Operations - West,Payments Operations,West,2025-09-01,632,14,0,0.0222,4.87,0.9668,66669.60,105.49,46.5
+D04,Payments Operations - West,Payments Operations,West,2025-10-01,625,11,0,0.0176,4.83,0.9776,69709.42,111.54,46.0
+D04,Payments Operations - West,Payments Operations,West,2025-11-01,603,13,0,0.0216,4.85,0.9635,73230.50,121.44,44.3
+D04,Payments Operations - West,Payments Operations,West,2025-12-01,675,7,0,0.0104,4.86,0.9704,70129.97,103.9,49.6
+D04,Payments Operations - West,Payments Operations,West,2026-01-01,664,11,0,0.0166,4.76,0.9789,74671.50,112.46,48.8
+D04,Payments Operations - West,Payments Operations,West,2026-02-01,561,12,0,0.0214,4.69,0.9733,72706.02,129.6,41.3
+D04,Payments Operations - West,Payments Operations,West,2026-03-01,707,5,0,0.0071,4.79,0.9745,73581.32,104.08,52.0
+D04,Payments Operations - West,Payments Operations,West,2026-04-01,651,15,0,0.023,4.9,0.9724,31908.51,49.01,47.9
+D04,Payments Operations - West,Payments Operations,West,2026-05-01,692,15,0,0.0217,4.98,0.9711,66729.00,96.43,50.9
+D04,Payments Operations - West,Payments Operations,West,2026-06-01,767,13,0,0.0169,4.84,0.9726,75905.68,98.96,56.4
+D04,Payments Operations - West,Payments Operations,West,2026-07-01,729,14,0,0.0192,4.81,0.9753,80021.08,109.77,53.6
+D04,Payments Operations - West,Payments Operations,West,2026-08-01,748,12,0,0.016,5.12,0.9572,73025.71,97.63,55.0
+D04,Payments Operations - West,Payments Operations,West,2026-09-01,733,6,0,0.0082,4.87,0.9714,74956.82,102.26,53.9
+D04,Payments Operations - West,Payments Operations,West,2026-10-01,797,15,0,0.0188,4.83,0.9699,80800.71,101.38,58.6
+D04,Payments Operations - West,Payments Operations,West,2026-11-01,732,15,0,0.0205,4.79,0.9754,75641.50,103.34,53.8
+D04,Payments Operations - West,Payments Operations,West,2026-12-01,342,5,6,0.0149,4.74,0.9673,,,25.1
+D05,Payments Operations - Central,Payments Operations,Central,2025-01-01,382,7,0,0.0183,4.9,0.9634,59476.71,155.7,24.8
+D05,Payments Operations - Central,Payments Operations,Central,2025-02-01,409,1,0,0.0024,4.51,0.9853,56793.87,138.86,26.6
+D05,Payments Operations - Central,Payments Operations,Central,2025-03-01,417,6,0,0.0144,5.07,0.9688,69685.80,167.11,27.1
+D05,Payments Operations - Central,Payments Operations,Central,2025-04-01,405,10,0,0.0247,4.71,0.9728,63468.66,156.71,26.3
+D05,Payments Operations - Central,Payments Operations,Central,2025-05-01,428,7,0,0.0164,4.94,0.9766,70594.38,164.94,27.8
+D05,Payments Operations - Central,Payments Operations,Central,2025-06-01,397,8,0,0.0202,5.38,0.9572,66621.59,167.81,25.8
+D05,Payments Operations - Central,Payments Operations,Central,2025-07-01,466,8,0,0.0172,5.15,0.9614,68313.91,146.6,30.3
+D05,Payments Operations - Central,Payments Operations,Central,2025-08-01,446,9,0,0.0202,4.64,0.9753,71536.89,160.4,29.0
+D05,Payments Operations - Central,Payments Operations,Central,2025-09-01,503,7,0,0.0139,4.69,0.9742,71296.19,141.74,32.7
+D05,Payments Operations - Central,Payments Operations,Central,2025-10-01,508,10,0,0.0197,4.94,0.9685,65148.83,128.25,33.0
+D05,Payments Operations - Central,Payments Operations,Central,2025-11-01,473,9,0,0.019,4.8,0.9746,66132.11,139.81,30.7
+D05,Payments Operations - Central,Payments Operations,Central,2025-12-01,518,10,0,0.0193,4.78,0.971,66633.12,128.64,33.6
+D05,Payments Operations - Central,Payments Operations,Central,2026-01-01,495,8,0,0.0162,4.76,0.9818,67574.52,136.51,32.1
+D05,Payments Operations - Central,Payments Operations,Central,2026-02-01,427,7,0,0.0164,4.82,0.9859,70124.30,164.23,27.7
+D05,Payments Operations - Central,Payments Operations,Central,2026-03-01,470,17,0,0.0362,5.11,0.9702,68899.33,146.59,30.5
+D05,Payments Operations - Central,Payments Operations,Central,2026-04-01,480,12,0,0.025,5.12,0.9583,67732.52,141.11,31.2
+D05,Payments Operations - Central,Payments Operations,Central,2026-05-01,520,12,0,0.0231,4.89,0.9769,69361.38,133.39,33.8
+D05,Payments Operations - Central,Payments Operations,Central,2026-06-01,518,6,0,0.0116,4.76,0.9749,74053.63,142.96,33.6
+D05,Payments Operations - Central,Payments Operations,Central,2026-07-01,552,9,0,0.0163,5.07,0.9656,79131.87,143.35,35.8
+D05,Payments Operations - Central,Payments Operations,Central,2026-08-01,549,14,0,0.0255,4.88,0.9617,71375.11,130.01,35.6
+D05,Payments Operations - Central,Payments Operations,Central,2026-09-01,600,17,0,0.0283,4.75,0.9817,68566.88,114.28,39.0
+D05,Payments Operations - Central,Payments Operations,Central,2026-10-01,562,7,0,0.0125,5.12,0.9573,72486.37,128.98,36.5
+D05,Payments Operations - Central,Payments Operations,Central,2026-11-01,605,3,0,0.005,4.93,0.9719,70255.53,116.12,39.3
+D05,Payments Operations - Central,Payments Operations,Central,2026-12-01,251,4,4,0.0162,5.07,0.9555,,,16.3
+D11,Card Operations,Card Operations,Central,2025-01-01,583,18,0,0.0309,4.49,0.9743,34661.89,59.45,60.7
+D11,Card Operations,Card Operations,Central,2025-02-01,534,9,0,0.0169,4.5,0.9682,43489.04,81.44,55.6
+D11,Card Operations,Card Operations,Central,2025-03-01,651,19,0,0.0292,4.35,0.977,35744.52,54.91,67.8
+D11,Card Operations,Card Operations,Central,2025-04-01,598,12,0,0.0201,4.33,0.9883,37354.85,62.47,62.3
+D11,Card Operations,Card Operations,Central,2025-05-01,594,15,0,0.0253,4.51,0.9731,35452.88,59.68,61.9
+D11,Card Operations,Card Operations,Central,2025-06-01,604,11,0,0.0182,4.4,0.9768,39859.08,65.99,62.9
+D11,Card Operations,Card Operations,Central,2025-07-01,659,12,0,0.0182,4.47,0.9712,44528.61,67.57,68.6
+D11,Card Operations,Card Operations,Central,2025-08-01,686,15,0,0.0219,4.21,0.9854,40237.91,58.66,71.5
+D11,Card Operations,Card Operations,Central,2025-09-01,664,20,0,0.0301,4.57,0.9684,40030.16,60.29,69.2
+D11,Card Operations,Card Operations,Central,2025-10-01,712,13,0,0.0183,4.2,0.9761,38556.77,54.15,74.2
+D11,Card Operations,Card Operations,Central,2025-11-01,624,11,0,0.0176,4.55,0.9712,46776.39,74.96,65.0
+D11,Card Operations,Card Operations,Central,2025-12-01,734,13,0,0.0177,4.42,0.9768,41031.54,55.9,76.5
+D11,Card Operations,Card Operations,Central,2026-01-01,694,15,0,0.0216,4.37,0.9827,39974.75,57.6,72.3
+D11,Card Operations,Card Operations,Central,2026-02-01,706,15,0,0.0212,4.54,0.9745,40974.02,58.04,73.5
+D11,Card Operations,Card Operations,Central,2026-03-01,710,18,0,0.0254,4.52,0.9732,40039.24,56.39,74.0
+D11,Card Operations,Card Operations,Central,2026-04-01,729,22,0,0.0302,4.28,0.9808,44589.64,61.17,75.9
+D11,Card Operations,Card Operations,Central,2026-05-01,768,20,0,0.026,4.38,0.9714,45293.85,58.98,80.0
+D11,Card Operations,Card Operations,Central,2026-06-01,793,20,0,0.0252,4.4,0.9811,43932.55,55.4,82.6
+D11,Card Operations,Card Operations,Central,2026-07-01,825,18,0,0.0218,4.55,0.977,43902.61,53.22,85.9
+D11,Card Operations,Card Operations,Central,2026-08-01,766,16,0,0.0209,4.66,0.9739,56378.69,73.6,79.8
+D11,Card Operations,Card Operations,Central,2026-09-01,833,18,0,0.0216,4.77,0.964,43448.53,52.16,86.8
+D11,Card Operations,Card Operations,Central,2026-10-01,823,19,0,0.0231,4.67,0.9696,49027.51,59.57,85.7
+D11,Card Operations,Card Operations,Central,2026-11-01,862,23,0,0.0267,4.98,0.9629,48029.06,55.72,89.8
+D11,Card Operations,Card Operations,Central,2026-12-01,335,11,12,0.0341,4.98,0.9659,,,34.9
+D12,Lending Operations,Lending Operations,Central,2025-01-01,285,6,0,0.0211,7.88,0.9719,32689.97,114.7,31.7
+D12,Lending Operations,Lending Operations,Central,2025-02-01,242,8,0,0.0331,7.71,0.9793,37783.32,156.13,26.9
+D12,Lending Operations,Lending Operations,Central,2025-03-01,254,2,0,0.0079,8.22,0.9764,36649.89,144.29,28.2
+D12,Lending Operations,Lending Operations,Central,2025-04-01,281,1,0,0.0036,8.05,0.9573,37885.43,134.82,31.2
+D12,Lending Operations,Lending Operations,Central,2025-05-01,271,2,0,0.0074,7.78,0.9815,34982.74,129.09,30.1
+D12,Lending Operations,Lending Operations,Central,2025-06-01,316,5,0,0.0158,7.96,0.9747,36874.30,116.69,35.1
+D12,Lending Operations,Lending Operations,Central,2025-07-01,312,9,0,0.0288,8.06,0.9615,35294.03,113.12,34.7
+D12,Lending Operations,Lending Operations,Central,2025-08-01,255,4,0,0.0157,7.64,0.9804,37300.25,146.28,28.3
+D12,Lending Operations,Lending Operations,Central,2025-09-01,299,2,0,0.0067,8.14,0.9699,36121.13,120.81,33.2
+D12,Lending Operations,Lending Operations,Central,2025-10-01,307,7,0,0.0228,8.12,0.9674,36741.85,119.68,34.1
+D12,Lending Operations,Lending Operations,Central,2025-11-01,271,7,0,0.0258,8.08,0.9594,32198.47,118.81,30.1
+D12,Lending Operations,Lending Operations,Central,2025-12-01,297,7,0,0.0236,8.07,0.9663,37243.33,125.4,33.0
+D12,Lending Operations,Lending Operations,Central,2026-01-01,325,9,0,0.0277,7.81,0.9754,33904.36,104.32,36.1
+D12,Lending Operations,Lending Operations,Central,2026-02-01,308,8,0,0.026,8.04,0.9708,44081.97,143.12,34.2
+D12,Lending Operations,Lending Operations,Central,2026-03-01,301,4,0,0.0133,8.06,0.9635,39464.64,131.11,33.4
+D12,Lending Operations,Lending Operations,Central,2026-04-01,344,4,0,0.0116,7.53,0.9651,35389.38,102.88,38.2
+D12,Lending Operations,Lending Operations,Central,2026-05-01,299,7,0,0.0234,8.16,0.9766,38011.67,127.13,33.2
+D12,Lending Operations,Lending Operations,Central,2026-06-01,320,10,0,0.0313,8.43,0.9437,40286.92,125.9,35.6
+D12,Lending Operations,Lending Operations,Central,2026-07-01,330,7,0,0.0212,8.52,0.9485,38105.41,115.47,36.7
+D12,Lending Operations,Lending Operations,Central,2026-08-01,313,9,0,0.0288,7.75,0.9808,36908.53,117.92,34.8
+D12,Lending Operations,Lending Operations,Central,2026-09-01,343,6,0,0.0175,8.96,0.9446,44044.70,128.41,38.1
+D12,Lending Operations,Lending Operations,Central,2026-10-01,375,8,0,0.0213,9.19,0.9253,39784.07,106.09,41.7
+D12,Lending Operations,Lending Operations,Central,2026-11-01,327,9,0,0.0275,9.0,0.9266,37652.35,115.14,36.3
+D12,Lending Operations,Lending Operations,Central,2026-12-01,154,2,2,0.0132,9.41,0.9276,,,17.1
+D13,Fraud & Disputes,Fraud & Disputes,Central,2025-01-01,92,4,0,0.0435,4.53,1.0,32538.31,353.68,12.4
+D13,Fraud & Disputes,Fraud & Disputes,Central,2025-02-01,97,2,0,0.0206,4.68,1.0,31879.18,328.65,13.1
+D13,Fraud & Disputes,Fraud & Disputes,Central,2025-03-01,108,2,0,0.0185,4.18,0.9815,33124.34,306.71,14.6
+D13,Fraud & Disputes,Fraud & Disputes,Central,2025-04-01,115,2,0,0.0174,4.26,1.0,31646.79,275.19,15.5
+D13,Fraud & Disputes,Fraud & Disputes,Central,2025-05-01,100,3,0,0.03,4.42,0.99,35270.25,352.7,13.5
+D13,Fraud & Disputes,Fraud & Disputes,Central,2025-06-01,114,3,0,0.0263,4.74,0.9912,34231.87,300.28,15.4
+D13,Fraud & Disputes,Fraud & Disputes,Central,2025-07-01,118,1,0,0.0085,4.36,0.9915,38108.99,322.96,15.9
+D13,Fraud & Disputes,Fraud & Disputes,Central,2025-08-01,104,1,0,0.0096,4.38,1.0,32533.34,312.82,14.1
+D13,Fraud & Disputes,Fraud & Disputes,Central,2025-09-01,130,1,0,0.0077,4.5,0.9923,32639.53,251.07,17.6
+D13,Fraud & Disputes,Fraud & Disputes,Central,2025-10-01,130,2,0,0.0154,4.35,0.9846,35169.38,270.53,17.6
+D13,Fraud & Disputes,Fraud & Disputes,Central,2025-11-01,120,6,0,0.05,4.17,0.9917,38000.71,316.67,16.2
+D13,Fraud & Disputes,Fraud & Disputes,Central,2025-12-01,156,3,0,0.0192,4.07,0.9872,33599.53,215.38,21.1
+D13,Fraud & Disputes,Fraud & Disputes,Central,2026-01-01,137,3,0,0.0219,4.17,1.0,35123.18,256.37,18.5
+D13,Fraud & Disputes,Fraud & Disputes,Central,2026-02-01,130,1,0,0.0077,4.09,0.9923,37165.65,285.89,17.6
+D13,Fraud & Disputes,Fraud & Disputes,Central,2026-03-01,138,3,0,0.0217,4.38,0.9928,36188.23,262.23,18.6
+D13,Fraud & Disputes,Fraud & Disputes,Central,2026-04-01,146,1,0,0.0068,4.34,1.0,33039.91,226.3,19.7
+D13,Fraud & Disputes,Fraud & Disputes,Central,2026-05-01,125,5,0,0.04,4.33,1.0,38058.72,304.47,16.9
+D13,Fraud & Disputes,Fraud & Disputes,Central,2026-06-01,127,5,0,0.0394,4.76,0.9843,39318.23,309.59,17.2
+D13,Fraud & Disputes,Fraud & Disputes,Central,2026-07-01,168,3,0,0.0179,4.44,1.0,38103.54,226.81,22.7
+D13,Fraud & Disputes,Fraud & Disputes,Central,2026-08-01,157,3,0,0.0191,4.54,0.9936,36326.44,231.38,21.2
+D13,Fraud & Disputes,Fraud & Disputes,Central,2026-09-01,149,3,0,0.0201,4.88,0.9866,37475.83,251.52,20.1
+D13,Fraud & Disputes,Fraud & Disputes,Central,2026-10-01,161,5,0,0.0311,4.94,0.9627,39873.80,247.66,21.8
+D13,Fraud & Disputes,Fraud & Disputes,Central,2026-11-01,137,3,0,0.0219,4.56,0.9854,38885.70,283.84,18.5
+D13,Fraud & Disputes,Fraud & Disputes,Central,2026-12-01,57,1,1,0.0179,4.31,0.9821,,,7.7

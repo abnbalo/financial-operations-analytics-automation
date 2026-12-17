@@ -1,0 +1,9 @@
+dept_name,transactions,cost_gbp,cost_per_txn_gbp,avg_monthly_txns_per_fte,cost_quartile
+Fraud & Disputes,899.0,229984.0,255.82,20.2,4
+Payments Operations - Central,3386.0,435869.0,128.73,36.6,4
+Lending Operations,2008.0,236782.0,117.92,37.2,3
+Payments Operations - East,3854.0,449718.0,116.69,45.3,3
+Payments Operations - West,4506.0,460352.0,102.16,55.2,2
+Payments Operations - South,4768.0,446181.0,93.58,53.7,2
+Payments Operations - North,5209.0,480582.0,92.26,60.3,1
+Card Operations,4902.0,284719.0,58.08,85.1,1
