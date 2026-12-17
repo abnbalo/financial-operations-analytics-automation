@@ -74,7 +74,7 @@ python run_pipeline.py               # ETL + warehouse + Tableau extracts + week
 python scripts/run_sql_analysis.py   # SQL analysis + data-quality assertions
 ```
 
-Requires Python 3.10+. DuckDB is embedded, so there is no database server to install. To use PostgreSQL instead, see *Portability* in `docs/03_technical_specification.md`.
+The source data and row-level outputs aren't stored in the repository, because they're large and fully reproducible: the first two commands rebuild them exactly. Requires Python 3.10+. DuckDB is embedded, so there is no database server to install. To use PostgreSQL instead, see *Portability* in `docs/03_technical_specification.md`.
 
 ## Tools: what was used and what each stands for
 

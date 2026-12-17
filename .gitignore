@@ -5,3 +5,12 @@ __pycache__/
 data/warehouse/*.duckdb
 data/tableau/tableau_transactions.csv
 data/raw/transactions_history.csv
+# Regenerable intermediate data (rebuild with the two commands in the README)
+data/clean/fact_*.csv
+data/clean/dim_customer.csv
+data/tableau/tableau_*.csv
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.db
+data/raw/archive/
+data/raw/incoming/
