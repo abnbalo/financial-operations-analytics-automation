@@ -2,7 +2,7 @@
 
 **FinServe Solutions (fictional) · Banking / Financial Services · End-to-end BI and process automation · Software cost: £0**
 
-**Author:** [Abdulrahman Balogun](https://abnbalo.github.io) · [Portfolio case study](https://abnbalo.github.io/projects/finserve-operations/)
+**Author:** [Abdulrahman Balogun](https://abnbalo.github.io) · [Portfolio case study](https://abnbalo.github.io/projects/finserve-operations/) · [Tableau Public dashboards](https://public.tableau.com/app/profile/abdulrahman.balogun/viz/FinServeOperationsPerformanceSyntheticData/A-ExecutivePerformance)
 
 > All data in this repository is **synthetic**, generated with a fixed random seed for a fictional company. No real customer, employee or business data is used, and no figure here describes a real organisation.
 
@@ -28,7 +28,7 @@ The full write-up for management is in [`docs/08_executive_summary.md`](docs/08_
 
 ## Dashboards
 
-Three interactive dashboards (Executive performance, Operational efficiency, Customer service) are published from the pipeline's KPI extracts: **[FinServe Operations Performance Dashboards](https://claude.ai/artifact/8D7bSEUznQydYRT3xYhEM6)**. They are private until you share them. Their source is in `dashboards/web/`; to show Tableau skills, rebuild them in Tableau Public with `dashboards/tableau_build_guide.md`.
+Three interactive dashboards (Executive performance, Operational efficiency, Customer service) are live on **[Tableau Public](https://public.tableau.com/app/profile/abdulrahman.balogun/viz/FinServeOperationsPerformanceSyntheticData/A-ExecutivePerformance)**, built from `data/tableau/finserve_kpis_tableau.csv`. A web version with KPI cards is in `dashboards/web/`, and `dashboards/tableau_build_guide.md` describes a fuller Tableau build.
 
 ## Architecture
 
@@ -81,7 +81,7 @@ The source data and row-level outputs aren't stored in the repository, because t
 | Contract skill | This project | Note |
 |---|---|---|
 | Alteryx workflow development | Python/pandas pipeline, with a KNIME build guide for the same workflow | KNIME and Python show transferable visual-workflow and ETL skills. **They are not hands-on Alteryx experience.** |
-| Tableau | Interactive web dashboards built from the same extracts, plus a Tableau Public build guide | Publish to Tableau Public to show Tableau itself. |
+| Tableau | Three dashboards published on Tableau Public | |
 | SQL | DuckDB (PostgreSQL-compatible syntax) | |
 | Scheduling | Windows Task Scheduler / cron calling `run_pipeline.py` | |
 
